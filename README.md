@@ -13,14 +13,110 @@ This repository is the public coordination and release home for OrganicOS. It de
 - A home for local-first AI, voice, device, streaming, and desktop services that are integrated into the operating system.
 - An open-source operating-system project whose source, packaging, and documentation are being consolidated around the OrganicOS name.
 
+## What this project is trying to build
+
+OrganicOS is a cross-platform operating environment. The goal is not simply to
+install another desktop on one computer. The goal is to make one OrganicOS
+system usable across a native Linux host, a Windows workstation, remote
+displays, connected devices, and a WSL2 bridge while keeping system services,
+desktop integrations, AI tools, and device paths coordinated.
+
+The native system is Linux. Windows is a display, workstation, and integration
+endpoint. WSL2 is an additional Linux runtime and bridge on Windows. These
+roles are connected, but they are not interchangeable: the headless Linux
+machine is the native OrganicOS host, while Windows and WSL2 extend how that
+host is viewed and used.
 
 ## Actual runtime arrangement
 
-OrganicOS runs on a headless Linux server. Plasma is the actual desktop environment and runs on X11.
+OrganicOS runs on a headless Linux server. The operating system starts a KDE
+Plasma desktop session on X11. A customized Plasma wallpaper application,
+derived from Sebastian Krzyszkowiak's upstream application substrate, provides
+the Wayland-capable wallpaper backend.
 
-A customized Plasma wallpaper application provides the Wayland-capable wallpaper backend. Moonlight Nebula runs in that wallpaper surface and presents the Windows desktop stream. Apollo Nebula and Supernova provide the Linux/KDE integration, capture, streaming, and handoff path.
+Moonlight Nebula runs inside that wallpaper surface and presents the Windows
+desktop stream. Apollo Nebula and Supernova provide the Linux/KDE integration,
+capture, streaming, and handoff infrastructure around the path. The result is
+a hybrid X11/Wayland display system: Linux and Plasma remain the host, while
+the Windows desktop is rendered through the wallpaper stream.
 
-Organic Glass is an application shim used to build and host other OrganicOS applications. It is not Plasma, not the Windows desktop, and not the operating system.
+`headless Linux server -> Plasma/X11 -> wallpaper application -> Wayland
+wallpaper surface -> Moonlight Nebula -> Windows desktop`
+
+The Windows side is also part of this operating model. A custom Moonlight
+Nebula fork receives the Linux desktop stream through the Windows extended
+monitor, while the custom Apollo Nebula/Supernova path performs GPU capture and
+streaming from the headless unit. A bridge layer connects the native system to
+the working OrganicOS WSL2 environment, so OrganicOS can also run as a WSL2
+Linux environment on Windows. WSL2 is a bridge and development/runtime target;
+it does not replace the native headless Linux operating system.
+
+Organic Glass is an OrganicOS application shim and integration surface used to
+build and host other OrganicOS applications. It is not the Plasma desktop, not
+the Windows desktop, not Apollo Nebula itself, and not the operating system by
+itself.
+
+## How the cross-platform system works
+
+### 1. Native OrganicOS host
+
+The headless unit boots Linux and runs the OrganicOS services, drivers, GPU
+capture path, system integrations, and KDE Plasma session. Plasma is the real
+desktop environment. The current session is X11, so the desktop shell,
+windows, panels, System Settings modules, and widgets run on that X11 session.
+
+### 2. Hybrid wallpaper display
+
+The customized Plasma wallpaper application is a display substrate, not a
+second desktop environment. It creates the Wayland-capable wallpaper surface
+inside the X11 Plasma desktop. X11 remains the host desktop protocol while a
+Wayland socket provides the backend surface for the wallpaper application.
+
+### 3. OrganicOS through Moonlight Nebula
+
+Moonlight Nebula is integrated into that wallpaper surface. The stream is
+rendered as part of the desktop background, so the OrganicOS environment can
+carry a live remote desktop surface instead of treating streaming as a
+separate application window. The animated wallpaper, Plasma shell, normal
+Linux windows, terminal, and streamed desktop are visible parts of one
+operating environment.
+
+### 4. GPU capture and Windows endpoint
+
+The custom Apollo Nebula and Supernova path captures the Linux display from the
+headless unit using GPU capture, performs the host and streaming work, and
+hands the stream to the custom Moonlight Nebula client on Windows. Windows
+shows the result through an extended monitor. The Windows desktop is the
+workstation view into the headless OrganicOS system, while the Linux machine
+remains the system running the operating environment.
+
+### 5. WSL2 bridge
+
+OrganicOS also has a working WSL2 environment. WSL2 provides a Linux runtime
+and bridge layer inside Windows for development, tooling, and Windows-side
+integration. It is part of the cross-platform design, but it is not a
+replacement for the native headless installation or a claim that the complete
+distribution image is finished.
+
+The complete relationship is:
+
+```text
+headless Linux unit
+  -> OrganicOS services and GPU capture
+  -> KDE Plasma on X11
+  -> customized Plasma wallpaper application
+  -> Wayland-capable wallpaper surface
+  -> Moonlight Nebula integration
+  -> Windows extended-monitor view
+  -> OrganicOS WSL2 bridge and Windows-side tooling
+```
+
+This architecture crosses operating-system services, KDE Plasma, X11,
+Wayland, GPU capture, remote display, Windows integration, WSL2, device
+control, and application shims. OrganicOS is being developed as a coordinated
+operating system and cross-platform runtime, not as a plugin that can be
+copied into a single application folder.
+
 ## Current status
 
 OrganicOS is under active development on Linux. The public repository is currently the integration and release boundary while hardware enablement, desktop integration, system services, packaging, and installation workflows are consolidated from the related source trees.
@@ -43,6 +139,8 @@ operating-system name.
 - [Module catalog](docs/MODULE_CATALOG.md) - the verified Organic Glass, Apollo Nebula, Moonlight Nebula, KDE, wallpaper, voice, and device modules.
 - [Input Nebula integration](docs/INPUT_NEBULA_INTEGRATION.md) - the operating-system subsystem boundary and deferred release gate.
 - [Project overview](docs/PROJECT_OVERVIEW.md) - the public scope and system identity.
+- [Acknowledgments](ACKNOWLEDGMENTS.md) - upstream projects, forks, authors, and attribution boundaries.
+- [Third-party notices](THIRD_PARTY_NOTICES.md) - license placement and release audit status.
 - [Historical design notes](docs/) - preserved research and proposal material.
 
 ## Visuals
@@ -55,4 +153,7 @@ Contributions to the Linux system, desktop integration, hardware support, packag
 
 ## License
 
-OrganicOS is released under the MIT License. See [LICENSE](LICENSE).
+OrganicOS-owned material is released under the MIT License. See [LICENSE](LICENSE).
+Upstream and fork-derived components retain their own licenses and notices; see
+the [acknowledgments](ACKNOWLEDGMENTS.md) and [third-party notices](THIRD_PARTY_NOTICES.md)
+before redistributing a build.
