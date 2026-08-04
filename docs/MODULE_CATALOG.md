@@ -178,10 +178,18 @@ event recorder, command references, and release-boundary documents make the
 system understandable. This documentation layer is part of the product: a
 system this integrated must be explainable, diagnosable, and recoverable.
 
-## Release boundary
+## Licensing and release boundary
+
+Each module remains subject to the license of the source it uses. This includes
+the modified Plasma shell and System Settings work, the Apollo KDE module, and
+the redesigned Plasma widgets. OrganicOS may document and package its own
+integration work, but it does not silently relicense KDE, Qt, Apollo, Plasma,
+or widget source as MIT. Original headers, copyright notices, upstream links,
+and license files must remain with the corresponding component.
 
 The catalog describes the architecture and current work. It does not mean
 that every module is already a standalone public package. Before a module is
 released, OrganicOS must record its source revision, upstream attribution,
 license, build path, tests, security model, runtime dependencies, and place in
-the OrganicOS installer or image.
+the OrganicOS installer or image. File-level license review remains required
+for the modified Plasma and widget trees.
