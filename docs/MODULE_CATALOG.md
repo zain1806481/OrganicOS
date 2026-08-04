@@ -30,6 +30,13 @@ Sebastian Krzyszkowiak and must retain that attribution. OrganicOS uses this
 substrate as an integration point for boot, animated, and live wallpaper work;
 it does not claim ownership of the upstream project.
 
+The current integration also uses this application model as a backend surface
+for a Wayland wallpaper process. That backend is separate from the main Plasma
+desktop session: the OrganicOS workstation currently presents a Plasma desktop
+running on X11 while the customized wallpaper application provides the
+Wayland-capable visual surface. This distinction matters for debugging,
+packaging, and future migration work.
+
 ### Organic boot and wallpaper system
 
 OrganicOS includes boot-loop identity, login and splash previews, animated
@@ -93,6 +100,29 @@ devices, not only inside one local desktop window.
 Input Nebula integrates Android display mirroring and focused phone input with
 the OrganicOS desktop, streaming client, ADB, scrcpy, pairing state, keyboard,
 mouse, clipboard, focus, process recovery, and system packaging.
+
+### Moonlight Nebula input and display path
+
+Moonlight Nebula is the remote-display and control path that connects the
+OrganicOS Linux environment to the Windows desktop and other displays. The
+current system grew from a headless Linux server: OrganicOS adds a Plasma
+desktop to that host, keeps the primary session on X11, and uses Apollo Nebula
+and Supernova for capture, streaming, launch, and handoff. Moonlight Nebula
+then presents that stream remotely and carries the paired control path back to
+Linux. Input Nebula supplies the focused Android/device input path alongside
+this stream, rather than replacing Moonlight.
+
+In practical terms, the path is:
+
+`Windows desktop or remote display -> Moonlight Nebula -> Supernova/Apollo
+capture and stream -> OrganicOS Plasma/X11 host -> Organic Glass and system
+services`
+
+Android control follows a parallel path through `Input Nebula -> ADB/scrcpy ->
+focused device input`, with explicit pairing and private-socket boundaries.
+This is why Input Nebula, Moonlight Nebula, Apollo Nebula, Organic Glass, and
+the KDE layer are documented as cooperating OS modules instead of unrelated
+plugins.
 
 ### Input Leap
 
