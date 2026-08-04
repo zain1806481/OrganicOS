@@ -1,33 +1,50 @@
 # OrganicOS
 
-OrganicOS is a complete Linux distribution and operating-system project. It combines the Linux base, OrganicOS desktop, system services, hardware integration, local AI, voice, streaming, device control, packaging, installation, and recovery into one operating environment.
+OrganicOS is a Linux distribution and complete operating-system project. It combines a Linux base, an OrganicOS desktop experience, system services, hardware integration, and local AI tools into one coherent operating environment.
 
-Public website: https://organic-os.org/
+Public website: [organic-os.org](https://organic-os.org/)
 
-This repository is the public GitHub home for the OrganicOS operating system. It documents the architecture, tracks the source components, and will hold the reproducible build and release workflows.
+This repository is the public coordination and release home for OrganicOS. It defines the system architecture, tracks the source components, and will hold reproducible packaging and installation workflows. The running system and desktop components are being consolidated from the related OrganicOS source projects; this repository does not yet contain a complete installable distribution image.
 
-## What we are building
+## What OrganicOS is
 
-OrganicOS is not a browser plugin, extension, theme, or separate assistant. It is an integrated Linux system with a desktop environment and the services that make the system usable across local, remote, and connected-device workflows.
-
-The current system includes Organic Glass, Nebula and OpenClaw services, KDE and Linux desktop integration, streaming and capture, Android and device control, Input Nebula, voice and automation, and the documentation and release tooling around them.
-
-## Input Nebula
-
-Input Nebula is an OrganicOS-integrated subsystem for Android display mirroring and focused phone input. It depends on the desktop, streaming client, ADB and scrcpy services, device pairing, input focus, and system packaging. It is not being represented as a standalone plugin or unrelated application.
+- A complete Linux operating system project, not a browser plugin or add-on.
+- A desktop environment and system integration layer built on Linux and KDE technologies.
+- A home for local-first AI, voice, device, streaming, and desktop services that are integrated into the operating system.
+- An open-source operating-system project whose source, packaging, and documentation are being consolidated around the OrganicOS name.
 
 ## Current status
 
-OrganicOS is under active Linux development. The public repository is being consolidated from the related source projects. It is not yet a finished installable image. A distribution release will require a reproducible build, installer, package set, update and recovery path, hardware validation, checksums, and release documentation.
+OrganicOS is under active development on Linux. The public repository is currently the integration and release boundary while hardware enablement, desktop integration, system services, packaging, and installation workflows are consolidated from the related source trees.
+
+The project should not be described as a finished distribution release until a reproducible build, installer or image, package set, and installation documentation are published.
 
 ## Project history
 
-The project previously used the name the earlier project name. Its early organic-computing, AI-at-the-hardware-boundary, broker-kernel, multi-state processing, firmware, and human-device concepts remain part of the project lineage. They are preserved in the docs archive while OrganicOS is the current Linux operating-system name.
+Early research notes about organic computing, AI-assisted firmware, multi-state
+processing, and human-device integration remain available in
+[`docs/archive/legacy-concepts/`](docs/archive/legacy-concepts/). They provide
+historical context; this repository uses OrganicOS as the current project and
+operating-system name.
 
 ## Documentation
 
-Project status: docs/PROJECT_STATUS.md. System architecture: docs/ARCHITECTURE.md. Repository map: docs/REPOSITORY_MAP.md. Input Nebula integration: docs/INPUT_NEBULA_INTEGRATION.md. Packaging and installer requirements: packaging/README.md.
+- [Project status](docs/PROJECT_STATUS.md) - current scope, implementation boundaries, and release criteria.
+- [System architecture](docs/SYSTEM_ARCHITECTURE.md) - the operating-system layers and ownership boundaries.
+- [How OrganicOS works](docs/HOW_ORGANICOS_WORKS.md) - the Linux, KDE, Organic Glass, streaming, and device paths.
+- [Module catalog](docs/MODULE_CATALOG.md) - the verified Organic Glass, Apollo Nebula, Moonlight Nebula, KDE, wallpaper, voice, and device modules.
+- [Input Nebula integration](docs/INPUT_NEBULA_INTEGRATION.md) - the operating-system subsystem boundary and deferred release gate.
+- [Project overview](docs/PROJECT_OVERVIEW.md) - the public scope and system identity.
+- [Historical design notes](docs/) - preserved research and proposal material.
+
+## Visuals
+
+Public screenshots and identity assets are available in [`assets/`](assets/), including the OrganicOS boot identity, Organic Glass, KDE shell, and Input Nebula surfaces.
+
+## Contributing
+
+Contributions to the Linux system, desktop integration, hardware support, packaging, documentation, and local AI services are welcome. Please open an issue describing the proposed change before beginning work that affects system architecture or distribution packaging.
 
 ## License
 
-OrganicOS is released under the MIT License. See LICENSE.
+OrganicOS is released under the MIT License. See [LICENSE](LICENSE).
