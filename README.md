@@ -22,7 +22,7 @@ OrganicOS is under active Linux development. The public repository is being cons
 
 ## Project history
 
-The project previously used the name OrganicQuantumAiOS. Its early organic-computing, AI-at-the-hardware-boundary, broker-kernel, multi-state processing, firmware, and human-device concepts remain part of the project lineage. They are preserved in the docs archive while OrganicOS is the current Linux operating-system name.
+The project previously used the name the earlier project name. Its early organic-computing, AI-at-the-hardware-boundary, broker-kernel, multi-state processing, firmware, and human-device concepts remain part of the project lineage. They are preserved in the docs archive while OrganicOS is the current Linux operating-system name.
 
 ## Documentation
 
