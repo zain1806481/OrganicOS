@@ -13,6 +13,14 @@ This repository is the public coordination and release home for OrganicOS. It de
 - A home for local-first AI, voice, device, streaming, and desktop services that are integrated into the operating system.
 - An open-source operating-system project whose source, packaging, and documentation are being consolidated around the OrganicOS name.
 
+
+## Actual runtime arrangement
+
+OrganicOS runs on a headless Linux server. Plasma is the actual desktop environment and runs on X11.
+
+A customized Plasma wallpaper application provides the Wayland-capable wallpaper backend. Moonlight Nebula runs in that wallpaper surface and presents the Windows desktop stream. Apollo Nebula and Supernova provide the Linux/KDE integration, capture, streaming, and handoff path.
+
+Organic Glass is an application shim used to build and host other OrganicOS applications. It is not Plasma, not the Windows desktop, and not the operating system.
 ## Current status
 
 OrganicOS is under active development on Linux. The public repository is currently the integration and release boundary while hardware enablement, desktop integration, system services, packaging, and installation workflows are consolidated from the related source trees.
