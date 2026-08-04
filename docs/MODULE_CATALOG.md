@@ -44,10 +44,12 @@ wallpaper assets, and experiments such as Organic AI live wallpaper and
 Moonlight Nebula wallpaper. These are visual system surfaces, not separate
 operating systems.
 
-## Organic Glass desktop surface
+## Organic Glass application shim
 
-Organic Glass is the primary custom desktop shell and application surface. It
-is an Electron-based system layer that gathers the following functions:
+Organic Glass is an Electron-based application shim and integration surface. It
+is used to build and host other OrganicOS applications; it is not the Plasma
+desktop and it is not the user's display environment. Its current application
+surfaces include:
 
 - launcher and app tiles;
 - Organic Nexus navigation and managed application surfaces;
@@ -61,8 +63,9 @@ is an Electron-based system layer that gathers the following functions:
 - Apollo Nebula application and dashboard surfaces;
 - command routing, tray integration, and local IPC.
 
-Organic Glass is not the whole operating system. It is the main visible shell
-through which the Linux system, services, and device paths are operated.
+Organic Glass is not the whole operating system or the desktop environment. It
+is one application layer through which selected Linux services, applications,
+and device paths are operated.
 
 ## Nebula and OpenClaw intelligence layer
 
@@ -75,10 +78,11 @@ The intelligence layer is designed to operate through explicit tools and
 security boundaries. It does not turn private memory, credentials, ADB state,
 or local sockets into public release material.
 
-## Apollo Nebula and Supernova
+## Apollo Nebula and Supernova integration
 
-Apollo Nebula and Supernova form the display, capture, and workstation bridge
-layer. The work includes:
+Apollo Nebula is the Linux/KDE integration and control layer for the display,
+capture, and workstation bridge. Supernova is the streaming/capture host
+runtime, and Moonlight Nebula is the client/receiver path. The work includes:
 
 - Apollo host and launch integration;
 - Apollo Nebula app shell and dashboard;
@@ -89,9 +93,19 @@ layer. The work includes:
 - Linux and Windows handoff paths;
 - Tailscale-aware private routing and diagnostics.
 
-This is operating-system infrastructure because OrganicOS is built to work
-across local monitors, remote displays, Windows handoffs, and connected
-devices, not only inside one local desktop window.
+The important runtime arrangement is not a local Apollo desktop. OrganicOS runs
+on a headless Linux server with Plasma on X11. Sebastian Krzyszkowiak's Plasma
+wallpaper application is the customized application substrate for the
+Wayland-capable wallpaper backend. Moonlight Nebula runs in that wallpaper
+surface and presents the Windows desktop stream. Apollo Nebula and Supernova
+support the capture, control, and handoff path around it.
+
+`headless Linux -> Plasma/X11 -> wallpaper application -> Wayland surface ->
+Moonlight Nebula -> Windows desktop`
+
+This is why OrganicOS is a hybrid X11/Wayland display system. Apollo Nebula
+should be documented as the integration/control layer, not as the Windows
+desktop and not as a standalone application that represents the whole system.
 
 ## Input and device layer
 

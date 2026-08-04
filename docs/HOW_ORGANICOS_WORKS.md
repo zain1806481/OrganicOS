@@ -4,10 +4,16 @@ OrganicOS works as a coordinated stack rather than a single executable.
 
 ## At startup
 
-Linux boots the supported hardware and starts the system services. The KDE and
-OrganicOS desktop layers establish the display, windows, input, shell, and
-desktop integration. Organic Glass and related surfaces then provide the
-user-facing control areas.
+Linux boots the headless server hardware and starts the system services. KDE
+starts the Plasma desktop session on X11. OrganicOS then starts the customized
+wallpaper application backend, which provides the Wayland-capable wallpaper
+surface used by the remote desktop stream.
+
+This is a hybrid display system: the host desktop is Plasma/X11, while the
+wallpaper surface is provided through the Wayland-capable application backend.
+Organic Glass is an application shim used to build and host OrganicOS
+applications around that desktop. It is not the desktop session and it is not
+the desktop stream itself.
 
 ## During normal use
 
@@ -23,9 +29,18 @@ state.
 
 ## Across displays and devices
 
-Streaming and capture infrastructure allows the system to be used through
-remote displays and Windows or other client handoffs. Android and phone paths
-extend the interaction model beyond the local Linux monitor.
+Apollo Nebula and Supernova provide the Linux-side capture, host, and KDE
+integration boundary. Moonlight Nebula is launched into the customized Plasma
+wallpaper surface, where it receives and renders the Windows desktop stream.
+This is how a headless Linux server presents the Windows desktop through its
+Plasma desktop without changing the underlying operating system.
+
+The primary path is:
+
+`Linux headless host -> Plasma/X11 -> Wayland wallpaper backend -> Moonlight
+Nebula -> Windows desktop stream`
+
+Android and phone paths extend the interaction model alongside this stream.
 
 Input Nebula coordinates phone mirroring and focused input through the desktop,
 streaming client, ADB/scrcpy path, and device session state. Pairing and device
