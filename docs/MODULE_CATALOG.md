@@ -1,0 +1,143 @@
+# OrganicOS Module Catalog
+
+OrganicOS is a system of cooperating modules. The modules below are the
+public map of the work currently found across the OrganicOS Linux workspace.
+Some are active local implementations, some are upstream-derived components,
+and some still require extraction and release review. A module is listed here
+to explain its role, not to claim that every part is already a finished distro
+package.
+
+## Linux and KDE integration
+
+### OrganicOS KDE shell
+
+The KDE/Plasma layer carries the OrganicOS visual and desktop identity. It
+includes shell defaults, icons, cursors, colors, boot and login visuals, lock
+screen and splash previews, window decoration, application style, and Plasma
+configuration work.
+
+### OrganicOS window decoration and style
+
+The `organic-os-decoration` work is derived from KDE Breeze and contains
+KDecoration, style, shell, and theme assets. Upstream attribution and license
+boundaries must remain visible when this work is published independently.
+
+### Plasma wallpaper application integration
+
+The wallpaper substrate allows an application or visual process to operate as
+a Plasma wallpaper or screensaver surface. The upstream project credits
+Sebastian Krzyszkowiak and must retain that attribution. OrganicOS uses this
+substrate as an integration point for boot, animated, and live wallpaper work;
+it does not claim ownership of the upstream project.
+
+### Organic boot and wallpaper system
+
+OrganicOS includes boot-loop identity, login and splash previews, animated
+wallpaper assets, and experiments such as Organic AI live wallpaper and
+Moonlight Nebula wallpaper. These are visual system surfaces, not separate
+operating systems.
+
+## Organic Glass desktop surface
+
+Organic Glass is the primary custom desktop shell and application surface. It
+is an Electron-based system layer that gathers the following functions:
+
+- launcher and app tiles;
+- Organic Nexus navigation and managed application surfaces;
+- assistant and assistant-text panels;
+- Nova Terminal and shell workflows;
+- notes, clock, calendar, appointments, and world-clock panels;
+- media and file browsing surfaces;
+- overlay HUD and desktop-adjacent controls;
+- wrappers for Cockpit, Jellyfin, Home Assistant, OpenWebUI, and OpenClaw;
+- Kokoro voice and text-to-speech panels;
+- Apollo Nebula application and dashboard surfaces;
+- command routing, tray integration, and local IPC.
+
+Organic Glass is not the whole operating system. It is the main visible shell
+through which the Linux system, services, and device paths are operated.
+
+## Nebula and OpenClaw intelligence layer
+
+Nebula and OpenClaw provide system-aware assistant and orchestration services.
+The layer includes memory and project context, skills, local tools, system
+mapping, event recording, service awareness, voice routing, Home Assistant
+integration, module packs, and gateway control.
+
+The intelligence layer is designed to operate through explicit tools and
+security boundaries. It does not turn private memory, credentials, ADB state,
+or local sockets into public release material.
+
+## Apollo Nebula and Supernova
+
+Apollo Nebula and Supernova form the display, capture, and workstation bridge
+layer. The work includes:
+
+- Apollo host and launch integration;
+- Apollo Nebula app shell and dashboard;
+- Apollo Nebula KDE System Settings module work;
+- GPU/display capture and workstation routing;
+- Supernova host configuration and lifecycle;
+- Moonlight Nebula client pairing and remote display;
+- Linux and Windows handoff paths;
+- Tailscale-aware private routing and diagnostics.
+
+This is operating-system infrastructure because OrganicOS is built to work
+across local monitors, remote displays, Windows handoffs, and connected
+devices, not only inside one local desktop window.
+
+## Input and device layer
+
+### Input Nebula
+
+Input Nebula integrates Android display mirroring and focused phone input with
+the OrganicOS desktop, streaming client, ADB, scrcpy, pairing state, keyboard,
+mouse, clipboard, focus, process recovery, and system packaging.
+
+### Input Leap
+
+Input Leap provides shared keyboard and mouse paths between systems and
+pre-login or desktop sessions. Its configuration, SDDM path, service lifecycle,
+and recovery behavior are part of the input boundary.
+
+### Android and device tools
+
+The device layer also includes wireless ADB discovery and pairing, phone shell
+paths, scrcpy sessions, DroidCam/VNC experiments, Waydroid and Android runtime
+experiments, and connected display or television control.
+
+## Voice, media, and local services
+
+- **Kokoro**: local text-to-speech and voice media generation surfaces,
+  including Organic Glass panels and browser side-panel integration.
+- **Whisper and openWakeWord**: speech recognition and wake-word paths under
+  the local assistant service layer.
+- **Home Assistant**: local automation, entity inventory, and service calls.
+- **Ollama and OpenWebUI**: local model and web-interface paths.
+- **Jellyfin and Cockpit**: media and system administration surfaces exposed
+  through Organic Glass wrappers.
+- **Tailscale Serve**: private HTTPS routing for selected local services,
+  subject to public-release security review.
+
+## Studio and cockpit surfaces
+
+The Audacity Persona Studio and Cockpit workspaces are development and media
+surfaces connected to the broader OrganicOS experience. They provide visual
+studio, voice, dashboard, branding, and media-control experiments. They are
+documented as integrations and sandboxes until their source boundaries and
+release licenses are reviewed.
+
+## Documentation and system mapping
+
+The Portal, repository map, documentation inventory, Nebula System Map MCP,
+event recorder, command references, and release-boundary documents make the
+system understandable. This documentation layer is part of the product: a
+system this integrated must be explainable, diagnosable, and recoverable.
+
+## Release boundary
+
+The catalog describes the architecture and current work. It does not mean
+that every module is already a standalone public package. Before a module is
+released, OrganicOS must record its source revision, upstream attribution,
+license, build path, tests, security model, runtime dependencies, and place in
+the OrganicOS installer or image.
