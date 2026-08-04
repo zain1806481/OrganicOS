@@ -40,6 +40,18 @@ The primary path is:
 `Linux headless host -> Plasma/X11 -> Wayland wallpaper backend -> Moonlight
 Nebula -> Windows desktop stream`
 
+## Windows endpoint and WSL2 bridge
+
+On the Windows side, a custom Moonlight Nebula fork receives the Linux desktop
+through an extended monitor. The custom Apollo Nebula/Supernova implementation
+uses GPU capture on the headless Linux unit, so the Windows display is a view
+of the Linux-hosted OrganicOS desktop rather than the source of that desktop.
+
+OrganicOS also runs in a working WSL2 environment. WSL2 acts as a bridge layer
+for Windows integration and Linux tooling. It is an additional OrganicOS
+runtime target connected to the Windows host, while the headless Linux machine
+remains the primary native operating-system environment.
+
 Android and phone paths extend the interaction model alongside this stream.
 
 Input Nebula coordinates phone mirroring and focused input through the desktop,
