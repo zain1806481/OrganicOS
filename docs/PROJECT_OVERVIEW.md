@@ -30,10 +30,12 @@ OrganicOS is being assembled from a running Linux environment and related
 source projects. The public GitHub repository is the coordination and release
 home while those components are consolidated.
 
-The system includes a Linux and KDE/Plasma base, the Organic Glass desktop
-surface, Nebula and OpenClaw assistant services, local voice and automation,
-streaming and capture infrastructure, Android and device-control paths,
-Input Nebula, packaging, installation, update, and recovery work.
+The system includes a Linux and KDE/Plasma base, the Organic Glass application
+shim, Nebula and OpenClaw assistant services, local voice and automation,
+GPU capture and streaming infrastructure, custom Moonlight Nebula and Apollo
+Nebula components, Android and device-control paths, Input Nebula, a Windows
+extended-monitor endpoint, a working OrganicOS WSL2 environment, packaging,
+installation, update, and recovery work.
 
 ## Why the project is significant
 
@@ -43,6 +45,11 @@ to the assistant. The assistant is connected to local services and tools.
 Remote display and input are connected to the same operating model. Phones and
 other devices can become controlled extensions of the system without making
 private ADB or control sockets public.
+
+The system is intentionally cross-host: the headless Linux machine is the
+native OrganicOS host, Windows is a display and integration endpoint through a
+custom Moonlight Nebula client and extended monitor, and WSL2 provides a
+working bridge/runtime environment on Windows.
 
 This is an engineering project, not a claim that speculative hardware already
 exists. Earlier research explored AI-assisted firmware, broker-kernel ideas,
