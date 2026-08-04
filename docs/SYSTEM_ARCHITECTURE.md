@@ -53,7 +53,25 @@ Apollo Nebula is the Linux/KDE integration and control boundary for this path.
 It is not the desktop being shown in the wallpaper and it should not be
 described as a standalone Apollo application screenshot.
 
-## Layer 4: Assistant and automation
+## Layer 4: Windows extended-monitor and WSL2 bridge
+
+The Windows endpoint uses a custom Moonlight Nebula fork to receive the Linux
+desktop stream. Windows presents that stream through an extended monitor, so
+the Linux Plasma desktop can be used from the Windows workstation while the
+headless Linux unit remains the host system.
+
+The custom Apollo Nebula/Supernova path uses GPU capture on the headless unit
+and carries the stream to the Windows-side Moonlight client. This is a remote
+desktop and display path, not a claim that Windows is the underlying OrganicOS
+kernel.
+
+OrganicOS also has a working WSL2 environment. The WSL2 integration is a
+bridge layer between Windows and OrganicOS: it provides a Linux runtime and
+integration target on Windows while the native headless Linux installation
+remains the primary operating-system host. The two paths are related, but WSL2
+should not be documented as identical to the native distribution image.
+
+## Layer 5: Assistant and automation
 
 Nebula and OpenClaw provide the assistant and orchestration layer. This layer
 connects memory, skills, local tools, command flow, voice paths, service
@@ -62,7 +80,7 @@ awareness, documentation, and system mapping.
 The assistant is not the operating system by itself. It is one system layer
 that operates through explicit tools and security boundaries.
 
-## Layer 5: Services and applications
+## Layer 6: Services and applications
 
 Local services provide voice, media, automation, dashboards, APIs, and device
 bridges. Applications use those services through documented interfaces rather
@@ -72,14 +90,14 @@ Input Nebula belongs here as an integrated subsystem. It crosses the desktop,
 streaming client, ADB and scrcpy device path, input focus, clipboard, pairing,
 and system packaging boundaries.
 
-## Layer 6: Streaming and connected devices
+## Layer 7: Streaming and connected devices
 
 Moonlight Nebula, Supernova, Apollo Nebula, Android, phones, televisions,
 Input Leap, and remote displays extend the system beyond one local monitor.
 The Windows desktop wallpaper stream is the primary remote-display path; Android
 and phone control are parallel connected-device paths.
 
-## Layer 7: Distribution and recovery
+## Layer 8: Distribution and recovery
 
 The distribution layer turns the system into something that can be installed,
 updated, rolled back, diagnosed, and recovered. It includes package manifests,
