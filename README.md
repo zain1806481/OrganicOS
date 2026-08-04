@@ -13,6 +13,21 @@ This repository is the public coordination and release home for OrganicOS. It de
 - A home for local-first AI, voice, device, streaming, and desktop services that are integrated into the operating system.
 - An open-source operating-system project whose source, packaging, and documentation are being consolidated around the OrganicOS name.
 
+## Executive summary
+
+OrganicOS is an open source operating system and integrated computing ecosystem
+that unifies AI, desktop computing, remote systems, development tools,
+automation, virtualization, media services, and cross-device workflows. It is
+not another standalone application or AI plugin. It combines proven open source
+technologies with original components into a cohesive operating system.
+
+The project is not defined by one feature. Its purpose is to make the pieces
+work together: local computing, cloud services, remote systems, AI, media,
+automation, development, and open source software in one transparent,
+extensible, community-driven platform.
+
+Read the full [OrganicOS Executive Summary](docs/EXECUTIVE_SUMMARY.md).
+
 ## What this project is trying to build
 
 OrganicOS is a cross-platform operating environment. The goal is not simply to
