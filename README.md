@@ -5,22 +5,36 @@ OrganicOS is a Linux distribution and complete operating-system project. It comb
 Public website: [organic-os.org](https://organic-os.org/)
 
 
-## Recent development — December 2026
+## From ideas to working technology
 
-OrganicOS is a personal engineering journey led by Shane Collins, with help from ChatGPT, Codex and the open-source community. Over the past few weeks, the project has expanded into Android-native development tools, local AI, speech, desktop integration and experimental application compatibility.
+OrganicOS is an independent engineering project led by Shane Collins. I am building a connected computing environment where Linux, Android, desktop applications, local AI and development tools work together. My aim is to inspire people to experiment, learn and build something of their own, using the resources they have.
 
-**[Explore the visual development gallery — 20 screenshots](organic-terminal/gallery/README.md)** · **[Read the development timeline](organic-terminal/DEVELOPMENT-HISTORY.md)** · [Organic Terminal](organic-terminal/README.md)
+I direct the architecture, integration, testing and iteration with help from ChatGPT, Codex and the open-source community. The challenge is not simply assembling existing programs: it is finding ways to make them work together, solving the problems encountered along the way, and turning ideas into useful technology.
+
+### December 2026 — engineering highlights
+
+| Project | What has been accomplished |
+| --- | --- |
+| Organic Terminal | Native ARM64 Android shell, multisession workspace, local compilation, SDK and Android integration. |
+| Jellyfish Native Engine | Native workload execution with demonstrated Android worker isolation, independent state and checkpoint recovery. |
+| WATM | Android-hosted Windows application compatibility; Notepad, Space Cadet Pinball and Cave Story used to explore and test the evolving execution environment. |
+| Enderby | Separate native Android execution backend for Moby; ARM64 build, image integrity verification and 29 parser/session and Moby contract tests. |
+| Organic Darwin | ARM64 shell and a working restricted Mach-O interpreter experiment. |
+| Nebula, Cortex JellyLink and Kokoro | Local model inference, AI orchestration research and on-device speech integration. |
+| Organic Glass and Organic Keyboard | Layered application workspace, controller and keyboard interfaces, and integrated AI tools. |
+
+**[Explore the 20-image development gallery](organic-terminal/gallery/README.md)** · **[Read the development timeline](organic-terminal/DEVELOPMENT-HISTORY.md)** · **[Organic Terminal and its engineering milestones](organic-terminal/README.md)**
 
 <table>
   <tr>
+    <td align="center"><a href="organic-terminal/gallery/02-jellyfish-core.jpg"><img src="organic-terminal/gallery/02-jellyfish-core.jpg" width="185" alt="Jellyfish Native Engine"></a><br>Jellyfish</td>
     <td align="center"><a href="organic-terminal/gallery/01-watm-runtime.jpg"><img src="organic-terminal/gallery/01-watm-runtime.jpg" width="185" alt="WATM runtime"></a><br>WATM</td>
     <td align="center"><a href="organic-terminal/gallery/14-native-terminal.jpg"><img src="organic-terminal/gallery/14-native-terminal.jpg" width="185" alt="Native ARM64 terminal"></a><br>Organic Terminal</td>
     <td align="center"><a href="organic-terminal/gallery/10-nebula-keyboard.jpg"><img src="organic-terminal/gallery/10-nebula-keyboard.jpg" width="185" alt="Nebula AI keyboard integration"></a><br>Nebula AI</td>
   </tr>
 </table>
 
-These are development snapshots, not finished product releases. The gallery is a celebration of experimentation, learning and the people whose work inspires this project.
-
+These milestones are part of a continuing engineering journey. Some implementations are in private development; [development status](organic-terminal/DEVELOPMENT-STATUS.md) and [licensing](organic-terminal/LICENSING.md) explain the scope of the public preview.
 
 This repository is the public coordination and release home for OrganicOS. It defines the system architecture, tracks the source components, and will hold reproducible packaging and installation workflows. The running system and desktop components are being consolidated from the related OrganicOS source projects; this repository does not yet contain a complete installable distribution image.
 

@@ -1,10 +1,12 @@
 # OrganicOS and Organic Terminal — development history
 
-**Baseline: December 14, 2026 | Active development**
+**Development record | December 15, 2026**
 
-This living record documents the development of OrganicOS and its Android-hosted development platform, Organic Terminal. Shane Collins leads the project direction, architecture, experimentation and release decisions, with AI-assisted development and contributions from upstream software communities.
+OrganicOS began with a vision of a computing environment that brings devices, operating systems, AI and human creativity together. Shane Collins leads its architecture, integration, experimentation and development decisions, with ChatGPT and Codex assisting with research, coding, debugging and testing.
 
-Dates indicate recorded development discussions or milestones, not necessarily first invention, public release or production qualification. Earlier reported demonstrations are distinguished from recent build/test evidence. This is an initial history, not an exhaustive development log.
+This timeline celebrates the work of turning ideas into functioning technology: the experiments, discoveries, stubborn bugs, redesigns and milestones that make an independent engineering project possible. Dates reflect recorded development activity and demonstrations.
+
+[Explore the visual development gallery](gallery/README.md)
 
 ## March–November 2026 — foundations
 
@@ -28,15 +30,15 @@ Dates indicate recorded development discussions or milestones, not necessarily f
 | --- | --- | --- |
 | December 3–4 | Android control-layer expansion, Organic Terminal sessions, native Android access, wake-word connectivity and terminal interface work | Development and reported demonstrations |
 | December 3–10 | Native terminal and SDK evolution: Android tooling, SSH, ADB, Shizuku, package management, build and signing workflows | Development; basic native terminal verified December 14 |
-| December 6–10 | Input Nebula cross-device input and Organic Keyboard full-layout, controller and AI-assisted input features | Experimental; device qualification ongoing |
-| December 7–10 | Organic Store development, biometric authorization research, signing infrastructure and game development | Development; individual features not fully qualified |
-| December 8–14 | Jellyfish/Ephyra runtime research, workload lifecycle, service orchestration, storage and isolation experiments | Experimental; limited source preview published December 14 |
-| December 9–10 | Local AI inference and NPU experiments, unified Nebula identity and Cortex orchestration research | Experimental |
-| December 11 | Windows application execution research using Wine and related compatibility tooling | Prior reported Notepad/game demonstrations; not production-qualified |
-| December 12–13 | Darwin/Mach-O research, including a simple interpreted Mach-O test | Experimental; no general macOS application compatibility claim |
-| December 14 | Enderby Android execution backend for Moby: standalone build, signed artifact installed and verified; contract tests and image-verification research | Artifact and contract milestones; real workload qualification incomplete |
-| December 14 | Organic Terminal candidate built and native PTY smoke tests passed; restrictive emulator removed from candidate | Verified development build, not installed or published |
-| December 14 | Dependency, bootstrap, native-library, ADB, SDK and AI licensing inventory; separate public project documentation | Initial audit; distribution clearance pending |
+| December 6–10 | Input Nebula cross-device input and Organic Keyboard full-layout, controller and AI-assisted input features | Full-layout keyboard, controller and cross-device input development |
+| December 7–10 | Organic Store development, biometric authorization research, signing infrastructure and game development | Store, signing, biometrics and game development milestones |
+| December 8–14 | Jellyfish/Ephyra runtime research, workload lifecycle, service orchestration, storage and isolation experiments | Native workload and isolation tests passed; source preview published December 14 |
+| December 9–10 | Local AI inference and NPU experiments, unified Nebula identity and Cortex orchestration research | On-device inference and orchestration development |
+| December 11 | Windows application execution research using Wine and related compatibility tooling | Notepad and game compatibility demonstrations |
+| December 12–13 | Darwin/Mach-O research, including a simple interpreted Mach-O test | Restricted Mach-O interpretation demonstrated |
+| December 14 | Enderby Android execution backend for Moby: standalone build, signed artifact installed and verified; contract tests and image-verification research | ARM64 build, image verification and 29 contract tests |
+| December 14 | Organic Terminal candidate built and native PTY smoke tests passed; restrictive emulator removed from candidate | Development build and native PTY tests passed |
+| December 14 | Dependency, bootstrap, native-library, ADB, SDK and AI licensing inventory; separate public project documentation | Component inventory and release planning |
 
 ## Supplemental development record — December 15, 2026
 
@@ -44,62 +46,50 @@ The following project areas and prior development activities are acknowledged as
 
 | Period | Project or development activity | Stage |
 | --- | --- | --- |
-| November 28–December 1 | Kokoro integration, Singing V11, Starlight Home and Organic voice/audio research | Reported experimental development |
+| November 28–December 1 | Kokoro integration, Singing V11, Starlight Home and Organic voice/audio research | Voice and audio research milestones |
 | November 28–December 14 | Organic Glass, cross-platform interfaces and desktop integration | Development |
 | November 29–December 3 | Organic AI Wake Core and custom wake-word research | Reported demonstrations and development |
 | December 1 | Jupiter Nano local AI communication experiment | Historical reported demonstration |
-| December 1–14 | Organic Android Control Layer, human-directed conversational engineering and device integration | Development; independent qualification ongoing |
+| December 1–14 | Organic Android Control Layer, human-directed conversational engineering and device integration | Conversational device integration and engineering workflows |
 | December 3–14 | Organic Engineering Core, engineering guides and development workflow | Development |
 | December 4 onward | Codex Compositor and intelligent desktop interface research | Design concept |
 | December 6–14 | Organic Sudo, native build tooling and service management | Development |
-| December 7–14 | Organic Signing Vault and biometric authorization | Development and artifact verification; full qualification pending |
+| December 7–14 | Organic Signing Vault and biometric authorization | Signing and biometric authorization development; artifact verification |
 | December 7–14 | Organic Guardian security research and Organic Package Registry | Development |
-| December 1–14 | Organic audio application portfolio, including Kokoro Console, Kokoro Speech, Vocal Studio, Singing Pair, Media Player, AutoPrompt and Notes | Installed application inventory recorded December 14; individual creation dates not established |
+| December 1–14 | Organic audio application portfolio, including Kokoro Console, Kokoro Speech, Vocal Studio, Singing Pair, Media Player, AutoPrompt and Notes | Installed application portfolio recorded December 14 |
 | December 7–14 | Organic Arcade and Nabu game development | Reported development |
 | December 3–14 | Organic network integration and secure service hosting | Development |
 | December 14 | NovaCore, Apollo, Input Nebula and Hermes integration review | Historical inspection report |
-| December 14–15 | Organic Compliance and portfolio-wide licensing inventory | Initial audit; redistribution clearance pending |
+| December 14–15 | Organic Compliance and portfolio-wide licensing inventory | Portfolio inventory and release planning |
 
-This supplemental record is deliberately non-enabling: source code, technical mechanisms, private engineering records and unreleased designs remain withheld. It does not grant new software rights, assert patent priority, or claim that every feature is complete. Existing upstream licenses and lawful independent development remain unaffected.
+These milestones reflect a broad portfolio of interconnected development work. Unpublished implementations remain private; the public gallery celebrates the results and the people behind them.
 
 ## Visual development record
 
-[View the twenty owner-selected development screenshots](gallery/README.md), published December 15, 2026, from the December 11–15 development period. These document experimental interfaces and demonstrations; implementation and private evidence remain withheld.
+[View the twenty owner-selected development screenshots](gallery/README.md), published December 15, 2026, from the December 11–15 development period. These show the progression of native execution, application compatibility, AI, speech and mobile interfaces.
 
 ## Feature portfolio
 
 - **Organic Terminal:** native shell workflows, sessions, terminal interface, Android integration, developer tools, package management, local execution and signing.
 - **OrganicOS desktop and bridge:** Linux/KDE desktop research, administration, WSL interoperability, remote connectivity, theming and user experience.
-- **Jellyfish / Ephyra:** native workload lifecycle, orchestration, isolation and recovery research.
-- **Enderby:** experimental Android execution backend for Moby, with independent workload qualification still required.
-- **Organic SDK:** local compilation and Android development environment; distribution scope and third-party rights under review.
+- **Jellyfish / Ephyra:** native workload execution, lifecycle, isolation and recovery. Recorded device tests demonstrated two independently isolated native workers, denied cross-worker access, independent state and restored checkpoints.
+- **Enderby:** Android execution backend for Moby development, with ARM64 build, content integrity validation and passing contract tests.
+- **Organic SDK:** local compilation and an Android development environment that supports building applications on the device.
 - **Android Translation Layer and Android control integration:** interoperability, device capabilities, ADB, Shizuku and Binder research.
-- **WATM / Darwin:** Windows compatibility and Mach-O execution research; no claim of general compatibility.
+- **WATM / Darwin:** Windows application execution and presentation integration, plus restricted Mach-O execution research.
 - **Nebula / Cortex / wake-word infrastructure:** assistant integration, local inference, NPU acceleration and intelligent orchestration research.
 - **Input Nebula / Organic Keyboard:** cross-device control, full keyboard layouts, controller and input features.
 - **Organic Store / Organic Package Registry:** software distribution, dependency planning, signing and compliance infrastructure.
-- **Organic Arcade / Nabu:** original game and character development, game runtime experiments and asset licensing review.
+- **Organic Arcade / Nabu:** original game and character development and game runtime experiments.
 - **Organic Glass:** desktop/interface and cross-device user experience research.
 
-## Release boundaries
+## Cortex JellyLink and hardware-accelerated AI
 
-Only project descriptions, selected milestones, licensing policy and the already published Jellyfish source preview are public under this record. No new implementation, APK, SDK, model, game asset or private engineering evidence is distributed here.
+Cortex JellyLink is Shane's ongoing research into how local AI and independently managed execution components can cooperate within OrganicOS. This work includes on-device inference, NPU integration and intelligent workload orchestration. The engineering challenge is to make these capabilities work together as a coherent system rather than as disconnected tools.
 
-The planned Organic Terminal Developer Preview will be separately scoped and reviewed. Unreleased independently owned and legally separable components are intended to remain proprietary by default, with separately negotiated commercial licensing where permissible. Applicable upstream terms and existing license grants remain intact. A private development label is not a new license and cannot restrict GPL-covered rights.
+Thank you to Qualcomm, Microsoft, Google, Samsung, Kokoro and the upstream communities for the platform technologies that support this work. Shane's independently developed orchestration and integration work remains in private development.
 
-See [Development status](DEVELOPMENT-STATUS.md) and [Licensing](LICENSING.md).
-
-## Private research acknowledgment and notice
-
-**December 15, 2026 — Cortex JellyLink and hardware-accelerated AI research.**
-
-OrganicOS records ongoing development of Cortex JellyLink, including research into on-device AI orchestration and NPU integration, led by Shane Collins with AI-assisted engineering. Implementation details, unpublished source, experimental designs and private engineering records are intentionally withheld.
-
-We acknowledge Qualcomm, Microsoft, Google, Samsung, the Kokoro developers and the relevant upstream communities for the technologies supporting this research. Their respective intellectual property and license terms remain intact.
-
-Please respect the boundaries of this independent development project. Do not access private systems or repositories without authorization, obtain or disclose confidential materials without permission, misrepresent authorship, or copy or commercially exploit protected unpublished work without the necessary rights. Please refrain from unauthorized interference with development. For legitimate collaboration or licensing inquiries, contact the project owner through this repository.
-
-All rights in eligible independently owned unpublished material are reserved to their respective rights holders. Existing open-source permissions, lawful independent development and statutory rights are unaffected. This dated notice documents the project's development direction; it does not establish patent priority, assert infringement by any person, or disclose the implementation.
+For public preview scope, licensing and protection of unpublished work, see [Development status](DEVELOPMENT-STATUS.md) and [Licensing](LICENSING.md).
 
 ## Acknowledgments
 
@@ -109,8 +99,8 @@ From brainstorming and architecture discussions to coding, debugging, research, 
 
 I also thank the open-source developers and communities whose work has made this research possible, including the Termux, Android, Linux, KDE, Moby, and other upstream communities. Their contributions and applicable licenses deserve recognition and respect.
 
-We also acknowledge **Google and Samsung** for their Android and on-device AI platform technologies. OrganicOS development makes use of Google AICore and ML Kit GenAI interfaces and investigates integration with Samsung's on-device AI services. Their respective platform software, models, SDKs and intellectual property remain subject to their own terms. Cortex, JellyLink and unreleased OrganicOS AI integration code remain in private development. This acknowledgment does not imply a partnership, endorsement or redistribution authorization.
+A special thank you to **Google and Samsung** for the Android and on-device AI technologies that have opened new possibilities for independent developers. OrganicOS has explored Google AICore and ML Kit GenAI integration and Samsung's on-device AI ecosystem. These technologies are important building blocks; the work of designing the OrganicOS architecture, integrating its components, debugging their interactions and shaping the user experience has been an ongoing engineering effort directed by Shane. The platform developers deserve credit for their technology, and the OrganicOS project deserves credit for its own integration and original development.
 
 — Shane Collins, OrganicOS project lead
 
-This acknowledgment recognizes AI-assisted development and upstream contributions. It does not imply sponsorship, endorsement, partnership, certification, or ownership of the project by OpenAI or any upstream organization.
+These acknowledgments express gratitude to the people whose work has helped make this independent project possible. See [Licensing](LICENSING.md) for the respective software rights and release terms.

@@ -1,19 +1,27 @@
 # Organic Terminal
 
-**Active development — pre-release**
+**A native Android engineering workspace | Active development**
 
-Organic Terminal is an Android-native developer environment being developed as part of the OrganicOS ecosystem. Its goal is to bring terminal workflows, development tools and local runtime integration together in a cohesive mobile engineering environment.
+Organic Terminal brings the tools of a developer workstation to an Android device: native shell access, multiple execution environments, local compilation, AI-assisted workflows and system integration. Developed by Shane Collins as part of OrganicOS, it builds on the Termux foundation and extends it through original integration and runtime work.
 
-The current implementation builds on Termux-derived components and includes ongoing independently developed OrganicOS extensions. Development is active; this announcement does not claim a finished product, complete platform compatibility, or production security qualification.
+## Engineering accomplishments
 
-## Release and licensing status
+- **Native ARM64 development:** a working shell, local toolchains, Android SDK integration, package management and signing workflows.
+- **Jellyfish Native Engine:** a native workload architecture designed to manage independent execution, lifecycle and recovery on Android. Recorded tests demonstrated distinct Android worker identities, denied cross-worker access, independent state, survival of one worker when another stopped, and checkpoint restoration.
+- **WATM:** Windows compatibility research using Wine and related tools. Running familiar applications and games on Android provided tangible milestones while developing and debugging the execution and presentation environment.
+- **Enderby:** a separate Android execution backend for Moby, with an ARM64 build, image integrity checks, and passing parser/session and Moby contract tests.
+- **Organic Darwin:** an ARM64 command-line environment and a restricted Mach-O interpreter experiment.
+- **Nebula and Organic Keyboard:** local AI-assisted workflows, input integration and controller interfaces.
+- **Android integration:** Shizuku-authorized shell access, device tools, floating terminal windows and a unified session selector.
 
-- No Organic Terminal APK or implementation source is distributed by this announcement.
-- The Termux-derived foundation retains its applicable GPLv3-only and other upstream licensing obligations.
-- Independently owned and legally separable future components may have distinct proprietary or commercial terms, subject to ownership and compatibility review.
-- The current build is undergoing a component-by-component licensing, corresponding-source and distribution audit. Bundled third-party software must be cleared or replaced before a commercial release.
-- Existing third-party and previously granted license rights are unaffected. No new license to unreleased software is granted by this announcement.
+[See the development gallery](gallery/README.md) · [Explore the project history](DEVELOPMENT-HISTORY.md) · [Read the technical milestones](DEVELOPMENT-STATUS.md)
 
-This project page documents ongoing work, not a release date or a promise of availability.
+## Why build this?
 
-For project updates, follow the OrganicOS repository.
+A phone can be more than a consumer device. Organic Terminal explores what becomes possible when a mobile device becomes an engineering workstation, a local AI environment and a platform for experimenting with new execution architectures.
+
+The work has involved repeated testing, debugging, design revisions and problem-solving, with Shane directing the engineering decisions and AI assisting with implementation. Thank you to the developers of Termux, Android, Wine, Moby, Shizuku and the many other technologies that help make this journey possible.
+
+## Developer preview
+
+The first public preview is being prepared as a selected portion of the wider environment. Working development milestones and release readiness are tracked separately. See [development status](DEVELOPMENT-STATUS.md) and [licensing and distribution](LICENSING.md) for details.

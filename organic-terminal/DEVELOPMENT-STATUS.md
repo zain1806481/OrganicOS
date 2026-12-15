@@ -1,35 +1,34 @@
-# Organic Terminal — development baseline
+# Organic Terminal — engineering milestones and development status
 
-**December 14, 2026 | Active development | Pre-release**
+**December 15, 2026 | Active development**
 
-Organic Terminal is being developed as an Android-hosted development and execution environment for the wider OrganicOS project. The initial public preview is deliberately scoped; it is not intended to contain the entire development environment.
+The project is building an Android-native engineering platform capable of bringing native execution, application compatibility, local AI and device integration into one workspace.
 
-## Project progress
+## Demonstrated progress
 
-| Area | Current stage |
+| Area | Development achievement |
 | --- | --- |
-| Terminal and native shell | Development build and basic native terminal tests completed |
-| Native runtime research | Experimental; broader workload qualification remains in progress |
-| Developer tooling | Local development environment assembled; distribution review ongoing |
-| Android integration | Under development and device qualification |
-| Cross-platform compatibility | Experimental research |
-| AI integration | Under development |
-| Package and release infrastructure | Under development and licensing review |
+| Native terminal | ARM64 native shell, development build and passing PTY smoke tests. |
+| Jellyfish | Native worker isolation demonstrated on the device; independent state, denied cross-worker access, lifecycle independence and checkpoint restoration. |
+| Ephyra | Existing native preview responds to the Docker client; native workload and durable recovery fixture passed. |
+| Enderby | ARM64 standalone and Moby build, 20 ART parser/session tests, 9 Moby contract tests and genuine image integrity verification. |
+| WATM | Notepad and game execution demonstrations used to exercise Windows compatibility and presentation integration on Android. |
+| Organic Darwin | Restricted Mach-O interpreter experiment and ARM64 shell. |
+| AI and input | Local model response, speech and keyboard/assistant integration demonstrations. |
+| Build and release tooling | Local SDK, signing, package inventory and release preparation. |
 
-These milestones describe development activity, not production certification, complete compatibility, or a finished operating system.
+## Jellyfish — isolation and execution
 
-## Developer preview scope
+Jellyfish is an Android-native execution architecture designed to manage workloads independently and support their lifecycle and recovery. Its purpose is not limited to reproducing a conventional Docker installation.
 
-A future preview is intended to demonstrate selected terminal capabilities and a minimal working environment. The full SDK, advanced runtime implementations, AI infrastructure and other unreleased OrganicOS components are outside its initial scope unless specifically approved.
+A recorded disposable device test passed with two native workers running under distinct Android identities. Cross-worker access was denied; each had independent native state; one worker continued after the other stopped; and a restarted worker restored its checkpoint. A separate native workload and recovery fixture also passed. These are meaningful milestones in Android-native workload management.
 
-This page is a project-status announcement only. It does not distribute source code, binaries, model weights, SDK archives, or confidential implementation details.
+The demonstrated isolation applies to the tested worker configuration. The separate native KV fixture was not Android-isolated. Broader workload compatibility, general container interoperability and production deployment are further engineering work; these do not erase the isolation already demonstrated.
 
-## Licensing
+## Next development objectives
 
-The applicable upstream licenses and prior grants remain in effect. Independently owned and legally separable proprietary components are intended to remain private by default, subject to separate commercial licensing where legally permissible. No license to unpublished software is granted by this page.
+Extend the native runtime toward more long-running workloads, broader executable compatibility, persistent storage, service coordination and Enderby integration with Moby. Continue refining AI orchestration, mobile development tools and the unified interface.
 
-A software preview will be distributed only after the actual release contents, applicable licenses, corresponding-source obligations and redistribution permissions have been reviewed and the owner approves the release. See [LICENSING.md](LICENSING.md).
+## Developer preview
 
-## Development history and acknowledgments
-
-See [Development history](DEVELOPMENT-HISTORY.md) for the chronological milestones, feature portfolio and acknowledgments to ChatGPT, Codex, the OpenAI team and upstream communities.
+The initial public preview will be a selected portion of the wider development environment. For the scope of distribution, third-party rights and release review, see [Licensing](LICENSING.md). For the complete development story and screenshots, see [Development history](DEVELOPMENT-HISTORY.md) and the [Visual development gallery](gallery/README.md).
