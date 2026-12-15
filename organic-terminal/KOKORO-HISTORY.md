@@ -62,6 +62,10 @@ The existing NovaCore Kokoro API runs in a conventional container. Its desktop-s
 
 On December 15, a read-only inspection found the running Kokoro API container, the live voice catalog, preserved integration artifacts, and active transcription services. A small neutral synthesis request completed successfully without playing or retaining the output. Orca was not running during the inspection, so the historical Orca configuration was verified from saved files rather than a fresh end-to-end screen-reader test.
 
+## Wyoming and Home Assistant voice integration
+
+March–April 2026 records also establish a Wyoming-compatible speech adapter configured for Kokoro, working alongside faster-whisper and a custom Nebula openWakeWord model in saved Home Assistant Assist pipelines. [Read the dated Wyoming voice engineering record](WYOMING-HISTORY.md).
+
 ## Acknowledgments
 
 Thank you to the creators of Kokoro (hexgrad), the FastKoko/Kokoro-FastAPI developers, Orca and GNOME accessibility contributors, Speech Dispatcher, PipeWire, KDE Plasma, faster-whisper and the wider open-source community. Their work makes these integrations possible.

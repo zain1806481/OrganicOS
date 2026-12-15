@@ -49,6 +49,10 @@ January 2026 Kokoro Say and Speech Dispatcher records show a separate speech-syn
 
 Additional NovaCore records establish independent Open WebUI, Jellyfin and Home Assistant runtime environments dating to 2025, with custom desktop and service integration developed in June 2026. These provide further examples of dependency separation and deliberate cooperation using native services, virtual environments and containers. [Explore the dated Home Assistant, Open WebUI and Jellyfin integration record](SERVICE-INTEGRATION-HISTORY.md).
 
+## Wyoming — cooperating speech engines
+
+March–April 2026 voice records show independent wake-word, transcription and Kokoro synthesis environments coordinated through Wyoming and Home Assistant. This is another example of dependency separation with a shared communication protocol. [Read the dated Wyoming voice pipeline history](WYOMING-HISTORY.md).
+
 ## From Linux integration to Android-native execution
 
 By December, Jellyfish had expanded these principles into native Android workload management. The recorded tests demonstrate real OS-enforced worker boundaries, independent execution and state recovery. Concurrent Redis workloads illustrate that these capabilities extend beyond a simple startup demonstration.

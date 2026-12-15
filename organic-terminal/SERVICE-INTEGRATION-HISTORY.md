@@ -29,6 +29,8 @@ Shane's Organic Glass integration adds a dedicated desktop application, independ
 
 The voice subsystem illustrates a mixed execution model: Home Assistant runs in its own native Python environment, while separately hosted Wyoming speech and wake-word services cooperate with it. The Whisper and wake-word containers were running at the time of inspection. The historical OpenAI-compatible Wyoming container was stopped.
 
+The [Wyoming and Nebula voice pipeline history](WYOMING-HISTORY.md) documents the preserved Kokoro adapter configuration, Whisper and custom wake-word services in greater detail.
+
 ## Open WebUI — independent AI backend, integrated experience
 
 Open WebUI operates as a separate native service with its own Python environment. The Organic Glass desktop application brings it into the OrganicOS workspace, while Nebula's compatibility bridge adapts web presentation and response handling for the integrated interface.

@@ -17,6 +17,8 @@ I direct the architecture, integration, testing and iteration with help from Cha
 
 **[Home Assistant, Open WebUI and Jellyfin — integration history](organic-terminal/SERVICE-INTEGRATION-HISTORY.md)** — independent native service environments, Organic Glass desktop interfaces and custom compatibility bridges, with records dating to September 2025.
 
+**[Wyoming and Nebula voice pipeline](organic-terminal/WYOMING-HISTORY.md)** — dated wake-word, Whisper and Kokoro integration records, including custom Nebula model development and live Wyoming protocol verification.
+
 ### December 2026 — engineering highlights
 
 | Project | What has been accomplished |
