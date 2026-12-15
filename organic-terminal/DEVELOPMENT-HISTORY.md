@@ -32,7 +32,7 @@ This timeline celebrates the work of turning ideas into functioning technology: 
 | December 3–10 | Native terminal and SDK evolution: Android tooling, SSH, ADB, Shizuku, package management, build and signing workflows | Development; basic native terminal verified December 14 |
 | December 6–10 | Input Nebula cross-device input and Organic Keyboard full-layout, controller and AI-assisted input features | Full-layout keyboard, controller and cross-device input development |
 | December 7–10 | Organic Store development, biometric authorization research, signing infrastructure and game development | Store, signing, biometrics and game development milestones |
-| December 8–14 | Jellyfish/Ephyra runtime research, workload lifecycle, service orchestration, storage and isolation experiments | Native workload and isolation tests passed; source preview published December 14 |
+| December 8–14 | Jellyfish/Ephyra half-container architecture, native execution, workload lifecycle, isolation and recovery | OS-enforced worker isolation, concurrent Redis workloads, independent state and recovery demonstrated; source preview published December 14 |
 | December 9–10 | Local AI inference and NPU experiments, unified Nebula identity and Cortex orchestration research | On-device inference and orchestration development |
 | December 11 | Windows application execution research using Wine and related compatibility tooling | Notepad and game compatibility demonstrations |
 | December 12–13 | Darwin/Mach-O research, including a simple interpreted Mach-O test | Restricted Mach-O interpretation demonstrated |
@@ -72,7 +72,7 @@ These milestones reflect a broad portfolio of interconnected development work. U
 
 - **Organic Terminal:** native shell workflows, sessions, terminal interface, Android integration, developer tools, package management, local execution and signing.
 - **OrganicOS desktop and bridge:** Linux/KDE desktop research, administration, WSL interoperability, remote connectivity, theming and user experience.
-- **Jellyfish / Ephyra:** native workload execution, lifecycle, isolation and recovery. Recorded device tests demonstrated two independently isolated native workers, denied cross-worker access, independent state and restored checkpoints.
+- **Jellyfish / Ephyra:** Shane's native Android half-container architecture, developed to isolate workload execution and state while enabling deliberately managed integration with the surrounding computing environment. Device tests demonstrated OS-enforced worker boundaries, lifecycle independence and checkpoint recovery. Concurrent Redis 8.12.2 workloads were created, started and managed through the Docker CLI, with separate database contents and successful restart recovery. This is a distinct execution architecture with its own design goals.
 - **Enderby:** Android execution backend for Moby development, with ARM64 build, content integrity validation and passing contract tests.
 - **Organic SDK:** local compilation and an Android development environment that supports building applications on the device.
 - **Android Translation Layer and Android control integration:** interoperability, device capabilities, ADB, Shizuku and Binder research.

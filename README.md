@@ -16,7 +16,7 @@ I direct the architecture, integration, testing and iteration with help from Cha
 | Project | What has been accomplished |
 | --- | --- |
 | Organic Terminal | Native ARM64 Android shell, multisession workspace, local compilation, SDK and Android integration. |
-| Jellyfish Native Engine | Native workload execution with demonstrated Android worker isolation, independent state and checkpoint recovery. |
+| Jellyfish Native Engine | Android-native half-container architecture with demonstrated OS-enforced worker isolation, concurrent Redis execution, independent state and checkpoint recovery; designed for controlled integration with host services and hardware. |
 | WATM | Android-hosted Windows application compatibility; Notepad, Space Cadet Pinball and Cave Story used to explore and test the evolving execution environment. |
 | Enderby | Separate native Android execution backend for Moby; ARM64 build, image integrity verification and 29 parser/session and Moby contract tests. |
 | Organic Darwin | ARM64 shell and a working restricted Mach-O interpreter experiment. |

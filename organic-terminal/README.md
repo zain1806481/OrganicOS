@@ -7,7 +7,7 @@ Organic Terminal brings the tools of a developer workstation to an Android devic
 ## Engineering accomplishments
 
 - **Native ARM64 development:** a working shell, local toolchains, Android SDK integration, package management and signing workflows.
-- **Jellyfish Native Engine:** a native workload architecture designed to manage independent execution, lifecycle and recovery on Android. Recorded tests demonstrated distinct Android worker identities, denied cross-worker access, independent state, survival of one worker when another stopped, and checkpoint restoration.
+- **Jellyfish Native Engine:** Shane Collins's Android-native half-container architecture. Jellyfish separates workload execution and state while designing for controlled communication with the surrounding system, services and hardware. Its isolation is a demonstrated accomplishment: native workers ran under distinct Android identities with enforced access boundaries, independent state and checkpoint recovery. Two Redis 8.12.2 workloads also ran concurrently through the Docker CLI, retained separate database contents and recovered state after restart. Jellyfish's purpose is to combine independence with integration, rather than reproduce a conventional container architecture.
 - **WATM:** Windows compatibility research using Wine and related tools. Running familiar applications and games on Android provided tangible milestones while developing and debugging the execution and presentation environment.
 - **Enderby:** a separate Android execution backend for Moby, with an ARM64 build, image integrity checks, and passing parser/session and Moby contract tests.
 - **Organic Darwin:** an ARM64 command-line environment and a restricted Mach-O interpreter experiment.

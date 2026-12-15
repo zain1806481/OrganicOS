@@ -14,7 +14,7 @@ Each screenshot represents a stage of real development, including the testing an
 
 ## 2. Jellyfish Native Core
 
-*Captured December 14, 2026.* Jellyfish Native Engine brings native workload management and isolation research to Android ARM64. Recorded device tests demonstrated independent native workers, denied cross-worker access, lifecycle independence and checkpoint recovery. This image shows the core interface online during development.
+*Captured December 14, 2026.* Jellyfish Native Engine is Shane's Android-native half-container architecture, designed to combine independent workload execution with deliberately managed integration with the surrounding system, services and hardware. OS-enforced isolation has been demonstrated on the device, including independent native workers, access boundaries and checkpoint recovery. Two concurrent Redis workloads also demonstrated independent data and restart recovery through the Docker CLI. This screenshot captures the native core interface online during development.
 
 <img src="02-jellyfish-core.jpg" alt="Jellyfish Native Core" width="340">
 
