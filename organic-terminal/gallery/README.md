@@ -46,11 +46,15 @@ The purpose is to share what independent developers can accomplish through creat
 
 *Captured December 13, 2026.* Space Cadet Pinball is used solely as a personal compatibility test demonstration to develop and validate the underlying WATM execution process and engines. It is not an OrganicOS game release or a redistribution of the game. All game rights remain with their respective holders.
 
+**Personal appreciation — Shane Collins:** I genuinely enjoy playing Space Cadet Pinball. Its classic arcade gameplay, colorful space-themed table and satisfying high-score challenge make it a pleasure to revisit. Getting to play it on my Android device while developing WATM makes the engineering journey even more rewarding. Thank you to the original Cinematronics developers, Maxis and Microsoft for their respective contributions to this enduring classic. [Original game credits](https://www.mobygames.com/game/4476/full-tilt-pinball/credits/windows/).
+
 <img src="07-watm-pinball.jpg" alt="WATM Space Cadet" width="340">
 
 ## 8. WATM Cave Story
 
 *Captured December 13, 2026.* Cave Story is used solely as a personal compatibility test demonstration to develop and validate the underlying WATM execution process and engines. It is not an OrganicOS game release or a redistribution of the game. Cave Story is the work of Daisuke Amaya (Pixel); all game rights remain with their respective holders.
+
+**Personal appreciation — Shane Collins:** I genuinely enjoy playing Cave Story. Its expressive pixel art, exploration, action-platforming and memorable world make it a wonderful example of independent game development. Having the opportunity to play it while testing WATM is both enjoyable and inspiring as an independent developer myself. A special thank you to Daisuke “Pixel” Amaya and Studio Pixel for creating such a remarkable game. [Support Cave Story+](https://store.steampowered.com/app/200900/Cave_Story/).
 
 <img src="08-watm-cave-story.jpg" alt="WATM Cave Story" width="340">
 
