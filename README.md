@@ -4,6 +4,24 @@ OrganicOS is a Linux distribution and complete operating-system project. It comb
 
 Public website: [organic-os.org](https://organic-os.org/)
 
+
+## Recent development — December 2026
+
+OrganicOS is a personal engineering journey led by Shane Collins, with help from ChatGPT, Codex and the open-source community. Over the past few weeks, the project has expanded into Android-native development tools, local AI, speech, desktop integration and experimental application compatibility.
+
+**[Explore the visual development gallery — 20 screenshots](organic-terminal/gallery/README.md)** · **[Read the development timeline](organic-terminal/DEVELOPMENT-HISTORY.md)** · [Organic Terminal](organic-terminal/README.md)
+
+<table>
+  <tr>
+    <td align="center"><a href="organic-terminal/gallery/01-watm-runtime.jpg"><img src="organic-terminal/gallery/01-watm-runtime.jpg" width="185" alt="WATM runtime"></a><br>WATM</td>
+    <td align="center"><a href="organic-terminal/gallery/14-native-terminal.jpg"><img src="organic-terminal/gallery/14-native-terminal.jpg" width="185" alt="Native ARM64 terminal"></a><br>Organic Terminal</td>
+    <td align="center"><a href="organic-terminal/gallery/10-nebula-keyboard.jpg"><img src="organic-terminal/gallery/10-nebula-keyboard.jpg" width="185" alt="Nebula AI keyboard integration"></a><br>Nebula AI</td>
+  </tr>
+</table>
+
+These are development snapshots, not finished product releases. The gallery is a celebration of experimentation, learning and the people whose work inspires this project.
+
+
 This repository is the public coordination and release home for OrganicOS. It defines the system architecture, tracks the source components, and will hold reproducible packaging and installation workflows. The running system and desktop components are being consolidated from the related OrganicOS source projects; this repository does not yet contain a complete installable distribution image.
 
 ## What OrganicOS is
