@@ -44,13 +44,13 @@ The purpose is to share what independent developers can accomplish through creat
 
 ## 7. WATM Space Cadet
 
-*Captured December 13, 2026.* Space Cadet Pinball compatibility demonstration alongside the Organic Keyboard and game controls. Game content belongs to its respective rights holders.
+*Captured December 13, 2026.* Space Cadet Pinball is used solely as a personal compatibility test demonstration to develop and validate the underlying WATM execution process and engines. It is not an OrganicOS game release or a redistribution of the game. All game rights remain with their respective holders.
 
 <img src="07-watm-pinball.jpg" alt="WATM Space Cadet" width="340">
 
 ## 8. WATM Cave Story
 
-*Captured December 13, 2026.* Experimental Cave Story game display with integrated controller interface. Cave Story is the work of Daisuke Amaya (Pixel); game rights remain with their respective holders.
+*Captured December 13, 2026.* Cave Story is used solely as a personal compatibility test demonstration to develop and validate the underlying WATM execution process and engines. It is not an OrganicOS game release or a redistribution of the game. Cave Story is the work of Daisuke Amaya (Pixel); all game rights remain with their respective holders.
 
 <img src="08-watm-cave-story.jpg" alt="WATM Cave Story" width="340">
 
