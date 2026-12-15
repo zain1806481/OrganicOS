@@ -4,6 +4,10 @@
 
 The Organic OS workstation extends the [Parallax Computing](PARALLAX-COMPUTING.md) presentation principle in two directions. Linux desktop streams can become Android wallpaper or television screensavers, and a physical Android device can become the live Linux desktop background while retaining an independent foreground control channel.
 
+## Earlier origins and the Omarchy Experiment
+
+The project lead recalls first developing these presentation principles through NovaCore's headless Ubuntu/Ollama server and remote Windows desktop integration, including Moonlight in Windows wallpaper. Omarchy was a later recreation and extension. The precise earlier Windows-side dates remain to be established from original files. The wider conceptual origin is preserved in the [January 2025 Organic Quantum AI OS archive](../docs/history/organic-quantum-ai-os/README.md).
+
 ## Linux to Android: Apollo, Sunshine and Moonlight Nebula
 
 September 9 records document a separate Apollo Nebula/Supernova service on Omarchy and a native rebuild correcting missing Wayland capture timestamps. Its original software-encoding test established initialization and service response; later P620 work is a separate development stage.

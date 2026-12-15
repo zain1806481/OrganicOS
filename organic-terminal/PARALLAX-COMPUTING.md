@@ -10,6 +10,10 @@ The central idea is to preserve independence where it matters and establish coop
 
 OrganicOS is the practical development platform for this vision. Its historical record now spans multiple computers, Android phones, television devices, native services, graphical environments and AI engines.
 
+## Conceptual origins — January 2025
+
+The [Organic Quantum AI OS archive](../docs/history/organic-quantum-ai-os/README.md) preserves the original January 2025 AI-integrated operating-system proposals. Shane recalls developing the vision on the road before the NovaCore server existed. NovaCore and Windows/Linux interoperability experiments were later practical steps; the September 2026 Omarchy Experiment extended those ideas. The early speculative multi-state hardware and biometric proposals are not equivalent to the later Parallax Computing architecture or demonstrated implementations.
+
 ## The architectural vocabulary
 
 | Concept | Role |

@@ -5,6 +5,10 @@ OrganicOS is a Linux distribution and complete operating-system project. It comb
 Public website: [organic-os.org](https://organic-os.org/)
 
 
+## Original vision — January 2025
+
+**[Organic Quantum AI OS — the original concept archive](docs/history/organic-quantum-ai-os/README.md)** preserves three recovered January 29–30, 2025 concept documents from Shane Collins's trucking years, before NovaCore and the Omarchy Experiment. The archive distinguishes the original speculative proposals from later demonstrated engineering.
+
 ## From ideas to working technology
 
 OrganicOS is an independent engineering project led by Shane Collins. I am building a connected computing environment where Linux, Android, desktop applications, local AI and development tools work together. My aim is to inspire people to experiment, learn and build something of their own, using the resources they have.

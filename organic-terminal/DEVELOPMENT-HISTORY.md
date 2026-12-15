@@ -8,6 +8,10 @@ This timeline celebrates the work of turning ideas into functioning technology: 
 
 [Explore the visual development gallery](gallery/README.md)
 
+## January 2025 — Organic Quantum AI OS
+
+The [original concept archive](../docs/history/organic-quantum-ai-os/README.md) preserves three papers internally dated January 29–30, 2025. The founder recalls developing the concept while working as an over-the-road truck driver, before the NovaCore headless AI installation. This is the conceptual origin; the later engineering timeline records implementation. The Omarchy Experiment is a subsequent expansion of earlier Windows/Linux work, not its origin.
+
 ## Parallax Computing — consolidated architectural review
 
 The December 15 review connects NovaCore's independent runtime and desktop integrations with Organic OS's September heterogeneous compute and Android interoperability research. The [Parallax Computing overview](PARALLAX-COMPUTING.md) defines the proposed architecture and its engineering foundations. The [heterogeneous computing history](HETEROGENEOUS-COMPUTING-HISTORY.md) preserves dated measurements, cross-device proofs, Vulkan storage experiments and the rooted Android node verification.
