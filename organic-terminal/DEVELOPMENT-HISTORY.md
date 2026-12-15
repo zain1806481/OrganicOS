@@ -38,6 +38,30 @@ Dates indicate recorded development discussions or milestones, not necessarily f
 | December 14 | Organic Terminal candidate built and native PTY smoke tests passed; restrictive emulator removed from candidate | Verified development build, not installed or published |
 | December 14 | Dependency, bootstrap, native-library, ADB, SDK and AI licensing inventory; separate public project documentation | Initial audit; distribution clearance pending |
 
+## Supplemental development record — December 15, 2026
+
+The following project areas and prior development activities are acknowledged as part of the November 28–December 14 development period. Dates are approximate recorded development periods, not claims of first invention or completed releases.
+
+| Period | Project or development activity | Stage |
+| --- | --- | --- |
+| November 28–December 1 | Kokoro integration, Singing V11, Starlight Home and Organic voice/audio research | Reported experimental development |
+| November 28–December 14 | Organic Glass, cross-platform interfaces and desktop integration | Development |
+| November 29–December 3 | Organic AI Wake Core and custom wake-word research | Reported demonstrations and development |
+| December 1 | Jupiter Nano local AI communication experiment | Historical reported demonstration |
+| December 1–14 | Organic Android Control Layer, human-directed conversational engineering and device integration | Development; independent qualification ongoing |
+| December 3–14 | Organic Engineering Core, engineering guides and development workflow | Development |
+| December 4 onward | Codex Compositor and intelligent desktop interface research | Design concept |
+| December 6–14 | Organic Sudo, native build tooling and service management | Development |
+| December 7–14 | Organic Signing Vault and biometric authorization | Development and artifact verification; full qualification pending |
+| December 7–14 | Organic Guardian security research and Organic Package Registry | Development |
+| December 1–14 | Organic audio application portfolio, including Kokoro Console, Kokoro Speech, Vocal Studio, Singing Pair, Media Player, AutoPrompt and Notes | Installed application inventory recorded December 14; individual creation dates not established |
+| December 7–14 | Organic Arcade and Nabu game development | Reported development |
+| December 3–14 | Organic network integration and secure service hosting | Development |
+| December 14 | NovaCore, Apollo, Input Nebula and Hermes integration review | Historical inspection report |
+| December 14–15 | Organic Compliance and portfolio-wide licensing inventory | Initial audit; redistribution clearance pending |
+
+This supplemental record is deliberately non-enabling: source code, technical mechanisms, private engineering records and unreleased designs remain withheld. It does not grant new software rights, assert patent priority, or claim that every feature is complete. Existing upstream licenses and lawful independent development remain unaffected.
+
 ## Feature portfolio
 
 - **Organic Terminal:** native shell workflows, sessions, terminal interface, Android integration, developer tools, package management, local execution and signing.
