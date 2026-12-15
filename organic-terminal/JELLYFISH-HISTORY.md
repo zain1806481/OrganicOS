@@ -53,6 +53,10 @@ Additional NovaCore records establish independent Open WebUI, Jellyfin and Home 
 
 March–April 2026 voice records show independent wake-word, transcription and Kokoro synthesis environments coordinated through Wyoming and Home Assistant. This is another example of dependency separation with a shared communication protocol. [Read the dated Wyoming voice pipeline history](WYOMING-HISTORY.md).
 
+## Organic Glass and independent visual environments
+
+March–November 2026 records document a separate application host, assistant listeners, application-specific displays, streaming and VM wallpaper launchers. These show the recurring OrganicOS approach of retaining independent execution contexts while integrating their capabilities with the surrounding desktop. [Read the Organic Glass and wallpaper engineering record](GLASS-WALLPAPER-HISTORY.md).
+
 ## From Linux integration to Android-native execution
 
 By December, Jellyfish had expanded these principles into native Android workload management. The recorded tests demonstrate real OS-enforced worker boundaries, independent execution and state recovery. Concurrent Redis workloads illustrate that these capabilities extend beyond a simple startup demonstration.

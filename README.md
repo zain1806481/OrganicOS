@@ -19,6 +19,8 @@ I direct the architecture, integration, testing and iteration with help from Cha
 
 **[Wyoming and Nebula voice pipeline](organic-terminal/WYOMING-HISTORY.md)** — dated wake-word, Whisper and Kokoro integration records, including custom Nebula model development and live Wyoming protocol verification.
 
+**[Organic Glass and executable wallpaper environments](organic-terminal/GLASS-WALLPAPER-HISTORY.md)** — March–November 2026 records of the application host, assistant bridges, independently launched visual environments, streaming and guest operating-system presentation.
+
 ### December 2026 — engineering highlights
 
 | Project | What has been accomplished |

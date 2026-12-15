@@ -8,6 +8,10 @@ This timeline celebrates the work of turning ideas into functioning technology: 
 
 [Explore the visual development gallery](gallery/README.md)
 
+## Organic Glass and independent visual environments
+
+The March 21 Organic Glass Git baseline, March wallpaper MCP server, April assistant bridge commits and subsequent application-wallpaper milestones establish a recurring design approach: independently managed applications and services presented within a coordinated desktop. Later VM wallpaper and terminal graphics work extends the approach to additional execution surfaces. [Explore the dated Organic Glass and wallpaper engineering history](GLASS-WALLPAPER-HISTORY.md).
+
 ## Independent services and desktop integration
 
 NovaCore's surviving Open WebUI, Jellyfin and Home Assistant service records date to September, November and December 2025 respectively. June 2026 Organic Glass desktop applications and Nebula compatibility bridges extend these independent service environments into a coordinated operating experience. [Read the dated service integration history](SERVICE-INTEGRATION-HISTORY.md).
