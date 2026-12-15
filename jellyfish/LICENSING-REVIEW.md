@@ -12,3 +12,7 @@ The developer preview is not a new blanket licensing grant or a transfer of owne
 No new Apache-2.0 grant or patent license has been added. Do not interpret this notice as withdrawing prior permissions, overriding the parent MIT license, or changing upstream licenses. Any separate future licensing of owner-controlled code requires an explicit decision by its rights holder. Further source or binary publication should wait for provenance and licensing review.
 
 This is an engineering inventory, not a legal determination.
+
+## Owner decision, 2026-12-14
+
+GPL-3.0-only plus separately negotiated commercial licensing is now the selected policy for future rights-cleared Jellyfish releases. See [LICENSING.md](LICENSING.md). File-level designation remains blocked on provenance and rights verification; previously granted permissions remain intact.
