@@ -62,6 +62,10 @@ The following project areas and prior development activities are acknowledged as
 
 This supplemental record is deliberately non-enabling: source code, technical mechanisms, private engineering records and unreleased designs remain withheld. It does not grant new software rights, assert patent priority, or claim that every feature is complete. Existing upstream licenses and lawful independent development remain unaffected.
 
+## Visual development record
+
+[View the ten owner-selected development screenshots](gallery/README.md), published December 15, 2026, from the December 11–14 development period. These document experimental interfaces and demonstrations; implementation and private evidence remain withheld.
+
 ## Feature portfolio
 
 - **Organic Terminal:** native shell workflows, sessions, terminal interface, Android integration, developer tools, package management, local execution and signing.
