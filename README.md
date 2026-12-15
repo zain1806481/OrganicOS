@@ -17,6 +17,8 @@ I direct the architecture, integration, testing and iteration with help from Cha
 
 **[Heterogeneous computing and cross-device engineering](organic-terminal/HETEROGENEOUS-COMPUTING-HISTORY.md)** — September–December 2026 evidence of Intel/NVIDIA GPU cooperation, shared-memory pipelines, Vulkan capability extension, ARM32/ARM64 execution, Android service bridges and a rooted Android TV computing node.
 
+**[Cockpit, Nebula and the application ecosystem](organic-terminal/COCKPIT-NEBULA-HISTORY.md)** — custom system-management overlays, AI registry and notebooks, agent gateway, Star Atlas, local voice, Organic Nexus and the OrganicOS portal; includes December 15 local service verification.
+
 ### Speech and accessibility engineering
 
 **[Kokoro, Orca and Kokoro Say — development history](organic-terminal/KOKORO-HISTORY.md)** — from January 2026 speech integration to global reading, voice selection, desktop accessibility, browser and Plasma interfaces, and live speech-service verification.

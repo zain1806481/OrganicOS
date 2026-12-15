@@ -116,6 +116,8 @@ Two different storage designs are documented: a 10 GiB-budget file API and a 5 G
 
 This hardware shows why independent execution and cooperative capability extension matter. Root can remove certain permission barriers, but it cannot supply missing kernel functionality or make every ABI automatically compatible. Jellyfish's alternative Android worker boundary work is documented separately; no Jellyfish engine installation on the Onn was established in this inspection.
 
+The related [Cockpit and Nebula history](COCKPIT-NEBULA-HISTORY.md) examines the actual agent frontends, management packages, project memory, application integration and local inference services built around these compute environments.
+
 ## 7. Relationship to the wider OrganicOS architecture
 
 The September research connects with earlier NovaCore work: Qt 5/Qt 6 dependency separation, Apollo and Moonlight, Kokoro/Orca, Wyoming, independent native services, Organic Glass and wallpaper application environments. December Android development extends the pattern with native shell tooling, Jellyfish fixed-profile worker isolation, Redis recovery, Enderby and compatibility experiments.
