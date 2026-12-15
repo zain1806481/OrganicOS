@@ -8,6 +8,10 @@ This timeline celebrates the work of turning ideas into functioning technology: 
 
 [Explore the visual development gallery](gallery/README.md)
 
+## Parallax Computing — consolidated architectural review
+
+The December 15 review connects NovaCore's independent runtime and desktop integrations with Organic OS's September heterogeneous compute and Android interoperability research. The [Parallax Computing overview](PARALLAX-COMPUTING.md) defines the proposed architecture and its engineering foundations. The [heterogeneous computing history](HETEROGENEOUS-COMPUTING-HISTORY.md) preserves dated measurements, cross-device proofs, Vulkan storage experiments and the rooted Android node verification.
+
 ## Organic Glass and independent visual environments
 
 The March 21 Organic Glass Git baseline, March wallpaper MCP server, April assistant bridge commits and subsequent application-wallpaper milestones establish a recurring design approach: independently managed applications and services presented within a coordinated desktop. Later VM wallpaper and terminal graphics work extends the approach to additional execution surfaces. [Explore the dated Organic Glass and wallpaper engineering history](GLASS-WALLPAPER-HISTORY.md).

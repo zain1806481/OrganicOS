@@ -60,6 +60,8 @@ The March wallpaper MCP server exposes tools for discovering and managing visual
 
 These are examples of software-controlled presentation, application lifecycle management and independent visual components. They support the broader OrganicOS direction of allowing user interfaces and services to be coordinated without forcing every component into one executable.
 
+The broader [Parallax Computing architectural proposal](PARALLAX-COMPUTING.md) connects these presentation environments with heterogeneous computation, independent execution and controlled interoperability.
+
 ## Connection to Jellyfish
 
 The recurring principle is to keep specialized execution environments independent while making their capabilities available to the larger system. Here that includes a Qt 6 streaming client alongside Qt 5 Plasma, a separate assistant listener, independent service backends, application-specific displays, and guest operating-system presentation.

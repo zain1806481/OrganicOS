@@ -24,6 +24,8 @@ The wider OrganicOS speech work also has its own dated [Kokoro, Orca and Kokoro 
 
 The [Organic Glass and wallpaper history](GLASS-WALLPAPER-HISTORY.md) records the earlier desktop application host, independently launched visual environments and assistant integration that inform the wider OrganicOS workspace.
 
+[Parallax Computing](PARALLAX-COMPUTING.md) connects Organic Terminal and Jellyfish to the wider architectural vision. The [heterogeneous computing history](HETEROGENEOUS-COMPUTING-HISTORY.md) documents earlier cross-architecture, GPU and connected Android node research.
+
 ## Why build this?
 
 A phone can be more than a consumer device. Organic Terminal explores what becomes possible when a mobile device becomes an engineering workstation, a local AI environment and a platform for experimenting with new execution architectures.

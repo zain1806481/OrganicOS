@@ -11,6 +11,12 @@ OrganicOS is an independent engineering project led by Shane Collins. I am build
 
 I direct the architecture, integration, testing and iteration with help from ChatGPT, Codex and the open-source community. The challenge is not simply assembling existing programs: it is finding ways to make them work together, solving the problems encountered along the way, and turning ideas into useful technology.
 
+### Parallax Computing and heterogeneous execution
+
+**[Parallax Computing — architectural vision and engineering foundations](organic-terminal/PARALLAX-COMPUTING.md)** — a unified overview of Dual Binary Architecture, Jellyfish, Organic Glass, ATL, independent speech and application environments, and cooperative computing across processors and devices.
+
+**[Heterogeneous computing and cross-device engineering](organic-terminal/HETEROGENEOUS-COMPUTING-HISTORY.md)** — September–December 2026 evidence of Intel/NVIDIA GPU cooperation, shared-memory pipelines, Vulkan capability extension, ARM32/ARM64 execution, Android service bridges and a rooted Android TV computing node.
+
 ### Speech and accessibility engineering
 
 **[Kokoro, Orca and Kokoro Say — development history](organic-terminal/KOKORO-HISTORY.md)** — from January 2026 speech integration to global reading, voice selection, desktop accessibility, browser and Plasma interfaces, and live speech-service verification.

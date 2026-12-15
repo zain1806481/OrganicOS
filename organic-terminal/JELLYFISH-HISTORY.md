@@ -57,6 +57,10 @@ March–April 2026 voice records show independent wake-word, transcription and K
 
 March–November 2026 records document a separate application host, assistant listeners, application-specific displays, streaming and VM wallpaper launchers. These show the recurring OrganicOS approach of retaining independent execution contexts while integrating their capabilities with the surrounding desktop. [Read the Organic Glass and wallpaper engineering record](GLASS-WALLPAPER-HISTORY.md).
 
+## Heterogeneous execution and capability extension
+
+The Organic OS workstation preserves September 2026 research into Intel-to-NVIDIA shared-RAM compute pipelines, parallel Kokoro neural-network branches, packed 16-bit Vulkan storage and remote Android Mali execution, together with cross-architecture ATL workers and real Android service callbacks. These experiments illuminate the wider principles of Jellyfish without conflating earlier mechanisms with its later Android worker isolation. See [heterogeneous computing history](HETEROGENEOUS-COMPUTING-HISTORY.md) and the [Parallax Computing architectural vision](PARALLAX-COMPUTING.md).
+
 ## From Linux integration to Android-native execution
 
 By December, Jellyfish had expanded these principles into native Android workload management. The recorded tests demonstrate real OS-enforced worker boundaries, independent execution and state recovery. Concurrent Redis workloads illustrate that these capabilities extend beyond a simple startup demonstration.
