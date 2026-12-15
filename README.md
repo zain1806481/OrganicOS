@@ -15,6 +15,8 @@ I direct the architecture, integration, testing and iteration with help from Cha
 
 **[Kokoro, Orca and Kokoro Say — development history](organic-terminal/KOKORO-HISTORY.md)** — from January 2026 speech integration to global reading, voice selection, desktop accessibility, browser and Plasma interfaces, and live speech-service verification.
 
+**[Home Assistant, Open WebUI and Jellyfin — integration history](organic-terminal/SERVICE-INTEGRATION-HISTORY.md)** — independent native service environments, Organic Glass desktop interfaces and custom compatibility bridges, with records dating to September 2025.
+
 ### December 2026 — engineering highlights
 
 | Project | What has been accomplished |

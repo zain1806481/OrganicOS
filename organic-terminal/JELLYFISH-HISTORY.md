@@ -45,6 +45,10 @@ The point is not that every historical Apollo configuration was the same as toda
 
 January 2026 Kokoro Say and Speech Dispatcher records show a separate speech-synthesis environment serving desktop clients through an integration bridge. The May Orca, global reader, KDE and application interfaces expand that principle into shared operating-system speech capabilities. The existing Kokoro backend uses a conventional container; the related Jellyfish design principle is dependency independence combined with deliberate cooperation. [Read the dated speech and accessibility engineering record](KOKORO-HISTORY.md).
 
+## Independent services and the Organic Glass desktop
+
+Additional NovaCore records establish independent Open WebUI, Jellyfin and Home Assistant runtime environments dating to 2025, with custom desktop and service integration developed in June 2026. These provide further examples of dependency separation and deliberate cooperation using native services, virtual environments and containers. [Explore the dated Home Assistant, Open WebUI and Jellyfin integration record](SERVICE-INTEGRATION-HISTORY.md).
+
 ## From Linux integration to Android-native execution
 
 By December, Jellyfish had expanded these principles into native Android workload management. The recorded tests demonstrate real OS-enforced worker boundaries, independent execution and state recovery. Concurrent Redis workloads illustrate that these capabilities extend beyond a simple startup demonstration.

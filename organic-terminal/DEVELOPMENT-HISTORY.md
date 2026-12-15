@@ -8,6 +8,10 @@ This timeline celebrates the work of turning ideas into functioning technology: 
 
 [Explore the visual development gallery](gallery/README.md)
 
+## Independent services and desktop integration
+
+NovaCore's surviving Open WebUI, Jellyfin and Home Assistant service records date to September, November and December 2025 respectively. June 2026 Organic Glass desktop applications and Nebula compatibility bridges extend these independent service environments into a coordinated operating experience. [Read the dated service integration history](SERVICE-INTEGRATION-HISTORY.md).
+
 ## Kokoro — speech as an operating-system capability
 
 January 2026 records show Kokoro Say and Speech Dispatcher integration on NovaCore. May development snapshots document Orca voice selection, global text reading, Speak Out Loud, KDE accessibility, browser and Plasma integration. The live speech backend was verified again on December 15. [Explore the dated Kokoro and Orca engineering history](KOKORO-HISTORY.md).
