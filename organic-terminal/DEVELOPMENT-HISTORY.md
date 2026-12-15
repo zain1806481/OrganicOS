@@ -64,7 +64,7 @@ This supplemental record is deliberately non-enabling: source code, technical me
 
 ## Visual development record
 
-[View the ten owner-selected development screenshots](gallery/README.md), published December 15, 2026, from the December 11–14 development period. These document experimental interfaces and demonstrations; implementation and private evidence remain withheld.
+[View the twenty owner-selected development screenshots](gallery/README.md), published December 15, 2026, from the December 11–15 development period. These document experimental interfaces and demonstrations; implementation and private evidence remain withheld.
 
 ## Feature portfolio
 
