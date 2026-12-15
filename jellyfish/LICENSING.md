@@ -1,18 +1,22 @@
-# Jellyfish dual-licensing policy
+# Jellyfish source-available and commercial licensing policy
 
-Adopted by the project owner on 2026-12-14 as the policy for future rights-cleared Jellyfish releases.
+Owner-approved direction, 2026-12-14. This supersedes the previous prospective GPL/community licensing policy for future independently owned Jellyfish releases. It does not change existing licenses.
 
-## Community and commercial tracks
+## Future release tracks
 
-1. Community: Jellyfish-owned components explicitly designated in a future release will be offered under GNU General Public License version 3 only (GPL-3.0-only). The unmodified reference license text is in [licenses/GPL-3.0-only.txt](licenses/GPL-3.0-only.txt). GPL permits commercial use and distribution subject to its terms; no purchase is required to exercise GPL rights.
-2. Commercial: For components for which the licensor controls all necessary rights, separate negotiated commercial agreements may offer alternative terms, such as proprietary redistribution, support or integration. No commercial license is granted by this policy, and no prices, warranties, indemnities, or patent rights are promised here. Contact the project owner through the [OrganicOS repository](https://github.com/zain1806481/OrganicOS) to discuss terms.
+- **Noncommercial community:** Rights-cleared software expressly designated in a future release may be offered under [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), subject to its exact terms. This is source-available, not an OSI open-source license. No release is designated under PolyForm by this policy alone.
+- **Paid commercial:** Uses outside the noncommercial license require separate permission from the verified rights holder, ordinarily through a paid written commercial agreement. This includes commercial product integration, commercial distribution and commercial deployments where the applicable license does not already permit them. No commercial permission, price, warranty or patent grant is made by this policy. Contact the owner through the OrganicOS repository.
 
-## Scope and transition
+PolyForm has expressly permitted uses, including specified educational and other organizations; the official license text controls. Counsel must review whether its permissions and patent provisions fit the business objective before designation.
 
-This is the chosen release policy, not a retroactive relicensing of the 0.1.0 preview. Existing rights granted under MIT or other applicable terms are unaffected. The GPL text is included for reference and for future expressly designated community releases; its presence alone does not designate every file as newly GPL-licensed.
+## Existing rights and boundaries
 
-The Android host excerpts retain their existing upstream license notices. Third-party components, including any Termux-derived code, are not offered under an alternative commercial license unless the necessary rights have been obtained. Unreleased Cortex components and other proprietary OrganicOS technology are not included in this policy by default. Enderby is a separate project.
+The 0.1.0 preview was published within an MIT-licensed repository and includes Android host excerpts with upstream GPLv3 notices. Existing applicable permissions remain unaffected. This policy does not retroactively impose a fee, revoke permissions or add restrictions to GPL-covered code. The GPL reference text remains in the repository for applicable third-party obligations, not as the new community policy.
 
-Before a dual-licensed release, record file-level copyright/provenance, verify authority to license and any applicable patent obligations, preserve third-party notices and source obligations, mark covered files with explicit licensing notices, and publish a release-specific scope manifest. Review contributor licensing agreements before accepting contributions intended for both tracks. See [LICENSING-REVIEW.md](LICENSING-REVIEW.md) for the current audit findings.
+Only independently owned, rights-cleared, legally separable code can enter the restricted community/commercial track. GPL-derived or otherwise encumbered components remain under their applicable terms. Keep future commercial core code in a separate private repository pending legal and technical review of the boundary. Do not assume IPC or a separate repository alone resolves GPL derivative-work questions.
 
-Copyright ownership is not transferred by this policy. Prior permissions are not revoked. Commercial contracts and final release notices should be reviewed by qualified counsel.
+Cortex and unreleased proprietary OrganicOS code are outside this policy unless specifically designated. Enderby remains separate.
+
+## Release gate
+
+No additional proprietary implementation should be made public pending provenance, human-authorship, contributor rights, third-party license compatibility, patent-disclosure, and security review. Before publication, prepare an explicit file-level license manifest, required notices and corresponding source where applicable, separate license texts and signed commercial terms. A policy is not an executed commercial agreement. No ownership transfer is intended.

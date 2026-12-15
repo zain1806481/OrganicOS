@@ -1,18 +1,20 @@
-# Jellyfish licensing and provenance — review status
+# Jellyfish licensing and release audit — 2026-12-14
 
-The developer preview is not a new blanket licensing grant or a transfer of ownership. The parent repository contains an MIT license; the Android host excerpts also retain the GPLv3-only notice from the Termux-derived host source. Any rights already granted under applicable licenses remain unaffected by this notice.
+## Results
 
-| Scope | Evidence | Review status |
-| --- | --- | --- |
-| broker/ and oci/ | No file-level copyright or SPDX headers found in the source snapshot | Confirm ownership and applicable licensing before any new grant |
-| cli/jellyfish | Source credits SharkWire for the holographic palette/phase approach | Confirm provenance and whether any third-party code or licensing obligations apply |
-| android-host/ | Existing Termux-derived GPLv3-only license notice; upstream exceptions referenced there | Confirm file-specific provenance and satisfy applicable GPL/notice requirements before further distribution |
-| Moby, containerd, full Cortex stack and binaries | Not included in this preview | Separate review required |
+- 19 original manifest entries match local SHA-256 and publicly served bytes; 19/19 verified.
+- 30 unit tests passed (6 broker, 24 OCI). This does not establish full runtime isolation or security.
+- Targeted credential-pattern scan of 19 source entries returned no hits. This is not a comprehensive security or secret-history audit.
+- 13 broker/OCI files have no explicit file-level attribution/license headers. Ownership and human-authorship evidence not established.
+- CLI credits SharkWire for the holographic palette/phase approach; provenance/license not yet found in searched project directories.
+- Four Android host Java excerpts and one upstream notice are present. Preserve existing applicable GPLv3 and exception terms. No alternative commercial rights established.
+- Python import inventory found standard-library modules and local modules; Java imports Android SDK, Java and org.json. This is not a full SBOM, license scan of transitive dependencies, or complete build audit.
+- The inspected local source directories did not expose Git metadata. Preserve development notes, backups and source history; lack of local Git metadata is not proof of independent authorship.
+- Full Cortex, Moby/containerd trees, binaries and complete host source are not part of the published preview.
+- Public preview sits in a repository with an MIT root license; prior applicable permissions are unaffected. Existing forks and copies cannot be reliably recalled.
 
-No new Apache-2.0 grant or patent license has been added. Do not interpret this notice as withdrawing prior permissions, overriding the parent MIT license, or changing upstream licenses. Any separate future licensing of owner-controlled code requires an explicit decision by its rights holder. Further source or binary publication should wait for provenance and licensing review.
+## Owner decision and gate
 
-This is an engineering inventory, not a legal determination.
+The owner selected a noncommercial community / paid commercial licensing model for future rights-cleared code, superseding the earlier prospective GPL/community decision. See [LICENSING.md](LICENSING.md). Zero files are currently certified for the restricted commercial track. Hold further proprietary source publication until rights, compatibility, full corresponding source obligations, patent implications and commercial terms are resolved. No blanket relicensing of existing files was performed.
 
-## Owner decision, 2026-12-14
-
-GPL-3.0-only plus separately negotiated commercial licensing is now the selected policy for future rights-cleared Jellyfish releases. See [LICENSING.md](LICENSING.md). File-level designation remains blocked on provenance and rights verification; previously granted permissions remain intact.
+This is an engineering audit, not a legal opinion, independent security assessment, or proof of ownership.

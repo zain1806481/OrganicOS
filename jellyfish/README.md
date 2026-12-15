@@ -56,7 +56,7 @@ signing material, prebuilt binaries or third-party dependency trees are included
 
 ## Licensing and contribution
 
-Jellyfish has adopted a prospective GPL-3.0-only community / negotiated commercial dual-licensing policy for rights-cleared components. See [LICENSING.md](LICENSING.md). The current preview retains existing applicable permissions; no retroactive relicensing or blanket commercial grant is intended.
+Jellyfish has adopted a prospective noncommercial source-available / paid commercial licensing policy for future rights-cleared components. See [LICENSING.md](LICENSING.md). The current preview retains existing applicable permissions; no retroactive relicensing or blanket commercial grant is intended. No further proprietary source release is authorized until review is complete.
 
 The parent OrganicOS repository has an MIT license. The Android host files
 are integration excerpts from the GPLv3-only Termux-derived source tree;
