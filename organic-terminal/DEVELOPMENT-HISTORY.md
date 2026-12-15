@@ -69,6 +69,8 @@ From brainstorming and architecture discussions to coding, debugging, research, 
 
 I also thank the open-source developers and communities whose work has made this research possible, including the Termux, Android, Linux, KDE, Moby, and other upstream communities. Their contributions and applicable licenses deserve recognition and respect.
 
+We also acknowledge **Google and Samsung** for their Android and on-device AI platform technologies. OrganicOS development makes use of Google AICore and ML Kit GenAI interfaces and investigates integration with Samsung's on-device AI services. Their respective platform software, models, SDKs and intellectual property remain subject to their own terms. Cortex, JellyLink and unreleased OrganicOS AI integration code remain in private development. This acknowledgment does not imply a partnership, endorsement or redistribution authorization.
+
 — Shane Collins, OrganicOS project lead
 
 This acknowledgment recognizes AI-assisted development and upstream contributions. It does not imply sponsorship, endorsement, partnership, certification, or ownership of the project by OpenAI or any upstream organization.
