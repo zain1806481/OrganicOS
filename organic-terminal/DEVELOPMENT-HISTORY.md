@@ -61,6 +61,18 @@ The planned Organic Terminal Developer Preview will be separately scoped and rev
 
 See [Development status](DEVELOPMENT-STATUS.md) and [Licensing](LICENSING.md).
 
+## Private research acknowledgment and notice
+
+**December 15, 2026 — Cortex JellyLink and hardware-accelerated AI research.**
+
+OrganicOS records ongoing development of Cortex JellyLink, including research into on-device AI orchestration and NPU integration, led by Shane Collins with AI-assisted engineering. Implementation details, unpublished source, experimental designs and private engineering records are intentionally withheld.
+
+We acknowledge Qualcomm, Microsoft, Google, Samsung, the Kokoro developers and the relevant upstream communities for the technologies supporting this research. Their respective intellectual property and license terms remain intact.
+
+Please respect the boundaries of this independent development project. Do not access private systems or repositories without authorization, obtain or disclose confidential materials without permission, misrepresent authorship, or copy or commercially exploit protected unpublished work without the necessary rights. Please refrain from unauthorized interference with development. For legitimate collaboration or licensing inquiries, contact the project owner through this repository.
+
+All rights in eligible independently owned unpublished material are reserved to their respective rights holders. Existing open-source permissions, lawful independent development and statutory rights are unaffected. This dated notice documents the project's development direction; it does not establish patent priority, assert infringement by any person, or disclose the implementation.
+
 ## Acknowledgments
 
 A big thank you to **ChatGPT, Codex, and the entire OpenAI team** for their assistance throughout the OrganicOS development journey.
