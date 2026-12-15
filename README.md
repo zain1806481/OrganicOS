@@ -19,6 +19,8 @@ I direct the architecture, integration, testing and iteration with help from Cha
 
 **[Cockpit, Nebula and the application ecosystem](organic-terminal/COCKPIT-NEBULA-HISTORY.md)** — custom system-management overlays, AI registry and notebooks, agent gateway, Star Atlas, local voice, Organic Nexus and the OrganicOS portal; includes December 15 local service verification.
 
+**[Bidirectional desktop presentation and Android wallpaper integration](organic-terminal/BIDIRECTIONAL-PRESENTATION-HISTORY.md)** — Apollo/Moonlight desktop streaming to Android, independent Onn sessions, and physical Android HDMI capture into the Omarchy background with a separate scrcpy control window.
+
 ### Speech and accessibility engineering
 
 **[Kokoro, Orca and Kokoro Say — development history](organic-terminal/KOKORO-HISTORY.md)** — from January 2026 speech integration to global reading, voice selection, desktop accessibility, browser and Plasma interfaces, and live speech-service verification.

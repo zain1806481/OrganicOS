@@ -62,6 +62,8 @@ These are examples of software-controlled presentation, application lifecycle ma
 
 The broader [Parallax Computing architectural proposal](PARALLAX-COMPUTING.md) connects these presentation environments with heterogeneous computation, independent execution and controlled interoperability.
 
+The [Organic OS bidirectional presentation chapter](BIDIRECTIONAL-PRESENTATION-HISTORY.md) extends these NovaCore records to Apollo/Moonlight Android wallpaper and Dream integration, and a physical Android capture background with independent foreground control on Omarchy.
+
 ## Connection to Jellyfish
 
 The recurring principle is to keep specialized execution environments independent while making their capabilities available to the larger system. Here that includes a Qt 6 streaming client alongside Qt 5 Plasma, a separate assistant listener, independent service backends, application-specific displays, and guest operating-system presentation.

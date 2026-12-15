@@ -53,6 +53,8 @@ The detailed measurements, dates and limits of the newly reviewed Organic OS mac
 
 The [Cockpit, Nebula and application ecosystem](COCKPIT-NEBULA-HISTORY.md) chapter adds the management and coordination layer: customized Cockpit packages, a backend registry and revision-checked notebooks, Star Atlas, a common agent frontend, local inference and speech services, the Organic Nexus context gateway and the local OrganicOS portal. These are complementary pieces of the architectural vision, with their own documented implementation and verification boundaries.
 
+The [bidirectional presentation history](BIDIRECTIONAL-PRESENTATION-HISTORY.md) documents both Linux-to-Android wallpaper streaming and the reverse physical Android-to-Linux wallpaper path, including independent input and live capture verification.
+
 ## The next architectural step
 
 The proposed Dual Binary Architecture would bring the independent application and presentation environments together into a more unified operating model. The direction is to consolidate the separate wallpaper plugins into a coordinated environment and develop a well-defined relationship between independently functioning software execution contexts.

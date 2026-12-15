@@ -16,6 +16,10 @@ The December 15 review connects NovaCore's independent runtime and desktop integ
 
 The [Cockpit and Nebula engineering history](COCKPIT-NEBULA-HISTORY.md) records July–December 2026 portal development, the September system-management and AI workspace, application compatibility work, the December Organic Nexus gateway and live local service verification. NovaCore's further desktop/settings modules and Windows-side history remain separate audit chapters.
 
+## Bidirectional presentation across Linux and Android
+
+See [the dated streaming and capture record](BIDIRECTIONAL-PRESENTATION-HISTORY.md) for September 2026 Apollo/Moonlight wallpaper, separate Onn desktop sessions and the Nebula Mirror capture/control architecture, including December 15 live capture verification.
+
 ## Organic Glass and independent visual environments
 
 The March 21 Organic Glass Git baseline, March wallpaper MCP server, April assistant bridge commits and subsequent application-wallpaper milestones establish a recurring design approach: independently managed applications and services presented within a coordinated desktop. Later VM wallpaper and terminal graphics work extends the approach to additional execution surfaces. [Explore the dated Organic Glass and wallpaper engineering history](GLASS-WALLPAPER-HISTORY.md).
