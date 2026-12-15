@@ -21,6 +21,8 @@ The project is building an Android-native engineering platform capable of bringi
 
 Jellyfish is Shane Collins's Android-native execution architecture, described by its creator as a **half-container**. Its central idea is to isolate workloads where independence matters while preserving intentionally authorized communication with the surrounding operating environment. The design aims to make access to host services, hardware and other cooperating components an integral part of workload orchestration, rather than treating integration as an afterthought. Isolation and communication are complementary design goals.
 
+The [dated history of Jellyfish](JELLYFISH-HISTORY.md) records earlier Linux applications of these principles: Apollo service boundaries, version-specific dependencies and Qt 5/Qt 6 desktop integration on NovaCore.
+
 ### Isolation accomplished on Android
 
 Recorded device tests on December 14 demonstrated native workers running simultaneously under distinct Android-assigned identities, with SELinux enforcement and denied access to peer memory, file descriptors, signals and parent private files. The fixed-profile test passed ten boundary checks per worker, including network socket restrictions and memory growth limits. Independent workload state, lifecycle independence and checkpoint restoration also passed.

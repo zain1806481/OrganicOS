@@ -25,6 +25,8 @@ I direct the architecture, integration, testing and iteration with help from Cha
 
 **[Explore the 20-image development gallery](organic-terminal/gallery/README.md)** · **[Read the development timeline](organic-terminal/DEVELOPMENT-HISTORY.md)** · **[Organic Terminal and its engineering milestones](organic-terminal/README.md)**
 
+**[Jellyfish: the evolution of the half-container](organic-terminal/JELLYFISH-HISTORY.md)** — dated engineering evidence from NovaCore's earlier Linux dependency and service separation work through December's demonstrated Android isolation and concurrent Redis execution.
+
 <table>
   <tr>
     <td align="center"><a href="organic-terminal/gallery/02-jellyfish-core.jpg"><img src="organic-terminal/gallery/02-jellyfish-core.jpg" width="185" alt="Jellyfish Native Engine"></a><br>Jellyfish</td>
