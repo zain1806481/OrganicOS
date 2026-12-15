@@ -29,3 +29,7 @@ This page is a project-status announcement only. It does not distribute source c
 The applicable upstream licenses and prior grants remain in effect. Independently owned and legally separable proprietary components are intended to remain private by default, subject to separate commercial licensing where legally permissible. No license to unpublished software is granted by this page.
 
 A software preview will be distributed only after the actual release contents, applicable licenses, corresponding-source obligations and redistribution permissions have been reviewed and the owner approves the release. See [LICENSING.md](LICENSING.md).
+
+## Development history and acknowledgments
+
+See [Development history](DEVELOPMENT-HISTORY.md) for the chronological milestones, feature portfolio and acknowledgments to ChatGPT, Codex, the OpenAI team and upstream communities.
