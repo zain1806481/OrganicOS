@@ -18,6 +18,8 @@ Organic Terminal brings the tools of a developer workstation to an Android devic
 
 **[Jellyfish's historical development](JELLYFISH-HISTORY.md)** traces its half-container principles through earlier Apollo, Plasma and Moonlight Nebula engineering on NovaCore, including Qt 5/Qt 6 compatibility and dedicated dependency environments.
 
+The wider OrganicOS speech work also has its own dated [Kokoro, Orca and Kokoro Say development history](KOKORO-HISTORY.md), documenting shared speech capabilities across desktop interfaces.
+
 ## Why build this?
 
 A phone can be more than a consumer device. Organic Terminal explores what becomes possible when a mobile device becomes an engineering workstation, a local AI environment and a platform for experimenting with new execution architectures.

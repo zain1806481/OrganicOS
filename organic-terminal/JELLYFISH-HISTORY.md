@@ -41,6 +41,10 @@ The April service-boundary work is another early example of this approach. The d
 
 The point is not that every historical Apollo configuration was the same as today's Jellyfish implementation. It is that the same recurring design problem — maintaining independent environments that can cooperate — informed the evolution of OrganicOS.
 
+## Another historical example — Kokoro speech integration
+
+January 2026 Kokoro Say and Speech Dispatcher records show a separate speech-synthesis environment serving desktop clients through an integration bridge. The May Orca, global reader, KDE and application interfaces expand that principle into shared operating-system speech capabilities. The existing Kokoro backend uses a conventional container; the related Jellyfish design principle is dependency independence combined with deliberate cooperation. [Read the dated speech and accessibility engineering record](KOKORO-HISTORY.md).
+
 ## From Linux integration to Android-native execution
 
 By December, Jellyfish had expanded these principles into native Android workload management. The recorded tests demonstrate real OS-enforced worker boundaries, independent execution and state recovery. Concurrent Redis workloads illustrate that these capabilities extend beyond a simple startup demonstration.
