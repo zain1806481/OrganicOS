@@ -1,0 +1,82 @@
+{
+  "files": {
+    "broker/binder_transport.py": {
+      "sha256": "0e05ce7a766c36d1c28fc1ba72fad25708039b6f4569acad0ecebb053312c80a",
+      "bytes": 2106
+    },
+    "broker/boundaries.py": {
+      "sha256": "0a9d078d7c57849f24fcf44d5a22d7ef3a90627d8abc05263b650638fd8e591a",
+      "bytes": 2125
+    },
+    "broker/bridge_contract.py": {
+      "sha256": "2ade1e987927424a452d44a53278fb72995393d39ae58d8a600449340c4f333e",
+      "bytes": 1852
+    },
+    "broker/lifecycle.py": {
+      "sha256": "1381e6db2ae82351db8142faa087c1380ea127d909d379a7bde407c3d28145d3",
+      "bytes": 2782
+    },
+    "broker/docker_binder_routes.py": {
+      "sha256": "086b2005c911d38dd233c9abee39b3875ce31d97cbec15ed59888ce1b1b44a03",
+      "bytes": 3879
+    },
+    "broker/android_isolated_adapter.py": {
+      "sha256": "2e844ee47e7ab4d53fcb86bbd15141a56eb17bba6eb81aae399f880509aa7110",
+      "bytes": 2540
+    },
+    "broker/test_binder_routes.py": {
+      "sha256": "d13544a1ef765f2288549e45c3938a975db3d4209657bc8e6f05b4a21ec3b39e",
+      "bytes": 2104
+    },
+    "broker/test_android_isolated_adapter.py": {
+      "sha256": "662142211fb836444c032e46e13c1def69a9305a7d7ac51328c4c7c4ae45ae3a",
+      "bytes": 1071
+    },
+    "oci/image_engine.py": {
+      "sha256": "30ea22bc2f00fcfe99b8eff692bb0a9217f962e65809a4083435da9c8b1d32a7",
+      "bytes": 17437
+    },
+    "oci/execution_contract.py": {
+      "sha256": "99776e782d4e880d061759fdafcd49d1bee34fe2b41d006a900b4f456006601b",
+      "bytes": 4082
+    },
+    "oci/jellyfish_oci.py": {
+      "sha256": "b0f1f00c2ea438aa6f1268e8eff9ac47393bf77f9948d36f8687a1f49a5c87fa",
+      "bytes": 3091
+    },
+    "oci/test_image_engine.py": {
+      "sha256": "b16aa3f2d8d76125022820bc8d1a5cf21bb5b7581f2978ca428eca3d2e2009fb",
+      "bytes": 4786
+    },
+    "oci/ephyra_oci.c": {
+      "sha256": "16b97ba17002d6cebce11c5c207e6aa23ae5fbe1f36df553c81e051505e43457",
+      "bytes": 7333
+    },
+    "cli/jellyfish": {
+      "sha256": "987e97dcea5e5bd167ea69a4a82b68fb670213a0b6da896799a104714e44d7a6",
+      "bytes": 9007
+    },
+    "android-host/EphyraBinderBroker.java": {
+      "sha256": "11db76966f6979f1220f1c68f8391df4d51aa9ae44c7c34f476d7fd7364dd94c",
+      "bytes": 23992
+    },
+    "android-host/EphyraDockerWorkerService.java": {
+      "sha256": "489f01b727c18b19d99b7bd1a1db281311d7c5b2f9042e5335c7bb5d05bb3ac3",
+      "bytes": 3009
+    },
+    "android-host/EphyraOciBroker.java": {
+      "sha256": "20a85bf1efa3dcda9f3ca6ca136b8ccf29eb5d637874cc7b2cec6b717d3f77b5",
+      "bytes": 11931
+    },
+    "android-host/EphyraOciService.java": {
+      "sha256": "2ec8c0db510da1fdd20b6a2c6faee20397c422290ab72c466fa31010a2fb70e3",
+      "bytes": 4491
+    },
+    "android-host/LICENSE.md": {
+      "sha256": "98a85a2f28a490d632015f0bed29bf0a29f168ae5d1627e50560a71d7bd7c240",
+      "bytes": 533
+    }
+  },
+  "blocked": [],
+  "scope": "allowlisted source-only preview; no runtime state, logs, binaries, vault, credentials or third-party trees"
+}

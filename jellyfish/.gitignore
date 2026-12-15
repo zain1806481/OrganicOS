@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.apk
+*.jks
+*.keystore
+.env
+*.log
+state/
